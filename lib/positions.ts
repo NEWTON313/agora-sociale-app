@@ -101,9 +101,9 @@ export const POSITIONS: Position[] = [
       { url: "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670", type: "presse", date: "2026-08-27", citation: "taxant davantage les successions" },
     ],
   },
-  // 3 — âge légal
+  // 4 — âge légal
   {
-    candidat: "melenchon", question: 3, choix: "A", mesureId: "jlm-retraites",
+    candidat: "melenchon", question: 4, choix: "A", mesureId: "jlm-retraites",
     dateSource: "2026-11-06",
     citation: "droit à la retraite à 60 ans à taux plein pour 40 annuités de cotisations",
     recoupements: [
@@ -115,7 +115,7 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "philippe", question: 3, choix: "B", mesureId: "ep-retraites-65-ans",
+    candidat: "philippe", question: 4, choix: "B", mesureId: "ep-retraites-65-ans",
     dateSource: "2026-09-29",
     recoupements: [
       {
@@ -124,10 +124,10 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  { candidat: "bouamrane", question: 3, choix: "B", mesureId: "kb-retraite-65-ans" },
-  // 4 — capitalisation
+  { candidat: "bouamrane", question: 4, choix: "B", mesureId: "kb-retraite-65-ans" },
+  // 5 — capitalisation
   {
-    candidat: "retailleau", question: 4, choix: "A", mesureId: "br-retraites",
+    candidat: "retailleau", question: 5, choix: "A", mesureId: "br-retraites",
     recoupements: [
       {
         url: "https://www.france24.com/fr/info-en-continu/20260922-retraites-retailleau-veut-instaurer-un-%C3%A2ge-minimal-de-d%C3%A9part-%C3%A0-63-ans-le-taux-plein-%C3%A0-65", type: "presse", date: "2026-09-22",
@@ -135,9 +135,9 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  // 5 — droit du sol
+  // 6 — droit du sol
   {
-    candidat: "retailleau", question: 5, choix: "A", mesureId: "br-droit-du-sol",
+    candidat: "retailleau", question: 6, choix: "A", mesureId: "br-droit-du-sol",
     recoupements: [
       {
         url: "https://la1ere.franceinfo.fr/mayotte/passes-d-armes-entre-le-pen-et-melenchon-le-droit-du-sol-a-mayotte-s-invite-une-nouvelle-fois-dans-la-campagne-presidentielle-1755522.html", type: "presse", date: "2026-11-07",
@@ -145,9 +145,9 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  { candidat: "dupont-aignan", question: 5, choix: "A", mesureId: "nda-droit-du-sol" },
+  { candidat: "dupont-aignan", question: 6, choix: "A", mesureId: "nda-droit-du-sol" },
   {
-    candidat: "le-pen", question: 5, choix: "A", mesureId: "mlp-immigration",
+    candidat: "le-pen", question: 6, choix: "A", mesureId: "mlp-immigration",
     recoupements: [
       {
         url: "https://www.france24.com/fr/info-en-continu/20260905-en-r%C3%A9visant-la-constitution-par-r%C3%A9f%C3%A9rendum-le-rn-au-pouvoir-ouvrirait-une-crise-majeure", type: "presse", date: "2026-09-05",
@@ -155,19 +155,9 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  // 6 — quotas
+  // 10 — mineurs délinquants
   {
-    candidat: "attal", question: 6, choix: "A", mesureId: "ga-immigration",
-    recoupements: [
-      {
-        url: "https://www.france24.com/fr/info-en-continu/20260530-pr%C3%A9sidentielle-en-meeting-attal-vante-sa-force-d-agir-et-expose-sa-promesse-fran%C3%A7aise", type: "presse", date: "2026-05-30",
-        citation: "une ambition d'une \"préférence travail\" pour l'immigration, via un système de quotas",
-      },
-    ],
-  },
-  // 7 — mineurs délinquants
-  {
-    candidat: "attal", question: 7, choix: "A", mesureId: "ga-justice-mineurs",
+    candidat: "attal", question: 10, choix: "A", mesureId: "ga-justice-mineurs",
     recoupements: [
       {
         url: "https://lcp.fr/actualites/justice-des-mineurs-gabriel-attal-veut-restaurer-l-autorite-aupres-des-jeunes", type: "presse", date: "2024-11-25",
@@ -176,7 +166,7 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "retailleau", question: 7, choix: "A", mesureId: "br-majorite-penale",
+    candidat: "retailleau", question: 10, choix: "A", mesureId: "br-majorite-penale",
     recoupements: [
       {
         url: "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/les-elus-lfi-ont-arme-la-violence-avec-leurs-mots-d-ordre-accuse-le-president-de-lr-bruno-retailleau_8242834.html", type: "presse", date: "2026-10-18",
@@ -184,18 +174,18 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  // 10 — régulation de l'installation des médecins
+  // 13 — régulation de l'installation des médecins
   {
-    candidat: "batho", question: 10, choix: "A", mesureId: "db-reguler-installation-medecins",
+    candidat: "batho", question: 13, choix: "A", mesureId: "db-reguler-installation-medecins",
     dateSource: "2025-04",
     citation: "ce n'est pas la remise en cause de la liberté d'installation, c'est le fait de la réguler",
     recoupements: [
       { url: "https://lcp.fr/actualites/deserts-medicaux-l-assemblee-nationale-vote-en-faveur-d-une-regulation-de-l-installation", type: "presse", date: "2025-04-03" },
     ],
   },
-  // 11 — nucléaire
+  // 14 — nucléaire
   {
-    candidat: "melenchon", question: 11, choix: "B", mesureId: "jlm-nucleaire",
+    candidat: "melenchon", question: 14, choix: "B", mesureId: "jlm-nucleaire",
     recoupements: [
       {
         url: "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3", type: "officielle", date: "2026-11-06",
@@ -204,9 +194,9 @@ export const POSITIONS: Position[] = [
       { url: "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841", type: "presse", date: "2026-11-06" },
     ],
   },
-  // 13 — protection de la production
+  // 16 — protection de la production
   {
-    candidat: "attal", question: 13, choix: "A", mesureId: "ga-preference-europeenne",
+    candidat: "attal", question: 16, choix: "A", mesureId: "ga-preference-europeenne",
     recoupements: [
       {
         url: "https://www.france24.com/fr/info-en-continu/20260917-gabriel-attal-plaide-pour-des-etats-unis-d-europe-le-projet-d-une-g%C3%A9n%C3%A9ration", type: "presse", date: "2026-09-17",
@@ -215,7 +205,7 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "melenchon", question: 13, choix: "A", mesureId: "jlm-moratoire-libre-echange",
+    candidat: "melenchon", question: 16, choix: "A", mesureId: "jlm-moratoire-libre-echange",
     dateSource: "2026-11-06",
     recoupements: [
       {
@@ -224,20 +214,20 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  // 15 — RIC
+  // 18 — RIC
   {
-    candidat: "egger", question: 15, choix: "A", mesureId: "ce-ric-pouvoir-maires",
+    candidat: "egger", question: 18, choix: "A", mesureId: "ce-ric-pouvoir-maires",
     dateSource: "2026-11-09",
     citation: "veut promouvoir le référendum d'initiative citoyenne (RIC) et donner plus de pouvoir aux maires",
   },
   {
-    candidat: "melenchon", question: 15, choix: "A", mesureId: "jlm-ric",
+    candidat: "melenchon", question: 18, choix: "A", mesureId: "jlm-ric",
     typeSource: "officielle", dateSource: "2026-11-06",
     citation: "Instaurer le référendum d'initiative citoyenne (RIC)",
   },
-  // 16 — proportionnelle
+  // 19 — proportionnelle
   {
-    candidat: "melenchon", question: 16, choix: "A", mesureId: "jlm-proportionnelle-49-3",
+    candidat: "melenchon", question: 19, choix: "A", mesureId: "jlm-proportionnelle-49-3",
     dateSource: "2026-11-06",
     recoupements: [
       {
@@ -246,9 +236,9 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  // 17 — sortie de l'UE ou de l'euro
+  // 20 — sortie de l'UE ou de l'euro
   {
-    candidat: "asselineau", question: 17, choix: "A", mesureId: "fa-frexit",
+    candidat: "asselineau", question: 20, choix: "A", mesureId: "fa-frexit",
     recoupements: [
       {
         url: "https://www.france24.com/fr/info-en-continu/20260519-agression-et-harc%C3%A8lement-sexuels-fran%C3%A7ois-asselineau-renvoy%C3%A9-en-proc%C3%A8s", type: "presse", date: "2026-05-19",
@@ -257,7 +247,7 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "dupont-aignan", question: 17, choix: "A", mesureId: "nda-frexit",
+    candidat: "dupont-aignan", question: 20, choix: "A", mesureId: "nda-frexit",
     recoupements: [
       {
         url: "https://www.franceinfo.fr/politique/nicolas-dupont-aignan/je-serai-le-seul-candidat-qui-propose-de-sortir-de-l-union-europeenne-dit-nicolas-dupont-aignan-qui-se-lance-dans-sa-quatrieme-campagne-presidentielle_8201024.html", type: "presse", date: "2026-09-19",
@@ -266,13 +256,13 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "melenchon", question: 17, choix: "B", mesureId: "jlm-europe-nouveaux-traites",
+    candidat: "melenchon", question: 20, choix: "B", mesureId: "jlm-europe-nouveaux-traites",
     typeSource: "officielle", dateSource: "2026-11-06",
     citation: "Avec nous, la France ne sortira ni de l'Union, ni de la zone euro",
   },
-  // 18 — intégration européenne
+  // 21 — intégration européenne
   {
-    candidat: "attal", question: 18, choix: "A", mesureId: "ga-etats-unis-europe",
+    candidat: "attal", question: 21, choix: "A", mesureId: "ga-etats-unis-europe",
     recoupements: [
       {
         url: "https://www.france24.com/fr/info-en-continu/20260917-gabriel-attal-plaide-pour-des-etats-unis-d-europe-le-projet-d-une-g%C3%A9n%C3%A9ration", type: "presse", date: "2026-09-17",
@@ -280,10 +270,10 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  { candidat: "retailleau", question: 18, choix: "B", mesureId: "br-bouclier-constitutionnel" },
-  // 20 — service national obligatoire
+  { candidat: "retailleau", question: 21, choix: "B", mesureId: "br-bouclier-constitutionnel" },
+  // 23 — service national obligatoire
   {
-    candidat: "glucksmann", question: 20, choix: "A", mesureId: "rg-service-civique",
+    candidat: "glucksmann", question: 23, choix: "A", mesureId: "rg-service-civique",
     dateSource: "2026-05-26",
     recoupements: [
       {
@@ -293,12 +283,12 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "melenchon", question: 20, choix: "A", mesureId: "jlm-conscription-ecologique",
+    candidat: "melenchon", question: 23, choix: "A", mesureId: "jlm-conscription-ecologique",
     recoupements: [{ url: "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841", type: "presse", date: "2026-11-06" }],
   },
-  // 22 — OTAN
+  // 25 — OTAN
   {
-    candidat: "philippe", question: 22, choix: "A", mesureId: "ep-ukraine-otan",
+    candidat: "philippe", question: 25, choix: "A", mesureId: "ep-ukraine-otan",
     recoupements: [
       {
         url: "https://www.france24.com/fr/info-en-continu/20260526-le-candidat-%C3%A0-la-pr%C3%A9sidentielle-fran%C3%A7aise-edouard-philippe-rencontre-zelensky-%C3%A0-kiev", type: "presse", date: "2026-05-26",
@@ -307,7 +297,7 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "asselineau", question: 22, choix: "B", mesureId: "fa-frexit",
+    candidat: "asselineau", question: 25, choix: "B", mesureId: "fa-frexit",
     recoupements: [
       {
         url: "https://www.france24.com/fr/info-en-continu/20260519-agression-et-harc%C3%A8lement-sexuels-fran%C3%A7ois-asselineau-renvoy%C3%A9-en-proc%C3%A8s", type: "presse", date: "2026-05-19",
@@ -315,9 +305,9 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  { candidat: "dupont-aignan", question: 22, choix: "B", mesureId: "nda-frexit" },
+  { candidat: "dupont-aignan", question: 25, choix: "B", mesureId: "nda-frexit" },
   {
-    candidat: "melenchon", question: 22, choix: "B", mesureId: "jlm-otan-commandement-integre",
+    candidat: "melenchon", question: 25, choix: "B", mesureId: "jlm-otan-commandement-integre",
     dateSource: "2026-11-06",
     recoupements: [
       {
@@ -335,29 +325,29 @@ export const POSITIONS: Position[] = [
     recoupements: [{ url: "https://www.franceinfo.fr/elections/presidentielle/surtaxer-les-mega-heritages-ou-reduire-les-droits-de-succession-le-debat-fiscal-qui-divise-la-gauche-et-la-droite-pour-la-presidentielle_8163758.html", type: "presse", date: "2026-08-27", citation: "une hausse de la contribution sur les héritages de plus de 4 millions d'euros" }],
   },
   {
-    candidat: "le-pen", question: 3, choix: "A", mesureId: "mlp-retraites",
+    candidat: "le-pen", question: 4, choix: "A", mesureId: "mlp-retraites",
     recoupements: [
       { url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html", type: "presse", date: "2026-09-30", citation: "à 62 ans, voire 60 ans" },
       { url: "https://www.france24.com/fr/france/20260827-premier-d%C3%A9bat-de-la-pr%C3%A9sidentielle-2027-les-principales-propositions-des-candidats", type: "presse", date: "2026-08-27", citation: "à 42 ans de cotisations et un âge légal de 62 ans" },
     ],
   },
   {
-    candidat: "tondelier", question: 3, choix: "A", mesureId: "mt-retraites",
+    candidat: "tondelier", question: 4, choix: "A", mesureId: "mt-retraites",
     dateSource: "2026-09-30",
     citation: "On revient mécaniquement à 62 ans en un trait de plume",
     recoupements: [{ url: "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751", type: "presse", date: "2026-09-16" }],
   },
   {
-    candidat: "attal", question: 4, choix: "A", mesureId: "ga-retraites",
+    candidat: "attal", question: 5, choix: "A", mesureId: "ga-retraites",
     recoupements: [{ url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html", type: "presse", date: "2026-09-30", citation: "d'ajouter une part de capitalisation" }],
   },
   {
-    candidat: "philippe", question: 4, choix: "A", mesureId: "ep-retraites-65-ans",
+    candidat: "philippe", question: 5, choix: "A", mesureId: "ep-retraites-65-ans",
     dateSource: "2026-09-29",
     recoupements: [{ url: "https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de", type: "presse", date: "2026-09-29", citation: "construire un système différent, mixte, qui associera répartition et capitalisation" }],
   },
   {
-    candidat: "melenchon", question: 4, choix: "B", mesureId: "jlm-retraites",
+    candidat: "melenchon", question: 5, choix: "B", mesureId: "jlm-retraites",
     dateSource: "2026-11-06",
     recoupements: [
       {
@@ -367,7 +357,7 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "retailleau", question: 9, choix: "A", mesureId: "br-fonctionnaires",
+    candidat: "retailleau", question: 12, choix: "A", mesureId: "br-fonctionnaires",
     dateSource: "2026-10-12",
     citation: "avec notamment le non-remplacement d'ici 2032 de 400.000 fonctionnaires partis à la retraite",
     recoupements: [{ url: "https://www.franceinfo.fr/elections/presidentielle/presidentielle-bruno-retailleau-veut-economiser-300-000-postes-dans-la-fonction-publique-grace-a-l-intelligence-artificielle_8279522.html", type: "presse", date: "2026-11-12", citation: "400 000 non-renouvellements de postes de fonctionnaires" }],
