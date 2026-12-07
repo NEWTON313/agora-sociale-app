@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from "react";
 import Link from "next/link";
 import { CLASSES_SOCIALES } from "@/lib/data";
+import { QUESTIONS } from "@/lib/boussole";
 import {
   classerProfil,
   SEUILS_NIVEAU_DE_VIE,
@@ -294,7 +295,7 @@ export default function SimulateurForm({ onContinuer, onPasser }: { onContinuer:
             <div className="font-display text-[0.84rem] font-medium text-ink-soft">Étape 2 sur 2</div>
             <h3 className="text-2xl mt-1 mb-2">Maintenant, vos choix</h3>
             <p className="text-ink-soft mb-5">
-              22 questions pour savoir quels candidats sont les plus proches de vos choix. Votre catégorie sociale sera
+              {QUESTIONS.length} questions pour savoir quels candidats sont les plus proches de vos choix. Votre catégorie sociale sera
               ensuite utilisée pour afficher, à côté, l&apos;effet économique estimé de leurs mesures sur votre situation.
             </p>
             <button

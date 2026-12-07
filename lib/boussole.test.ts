@@ -72,37 +72,37 @@ describe("calcul de proximité", () => {
   const melenchon = CANDIDATS.find((c) => c.id === "melenchon")!;
 
   it("accord complet = +1, désaccord complet = -1", () => {
-    // Mélenchon : Q3 A, Q11 B, Q20 A
-    expect(calculerProximite(melenchon, rep({ 3: "A", 11: "B", 20: "A" })).score).toBe(1);
-    expect(calculerProximite(melenchon, rep({ 3: "B", 11: "A", 20: "B" })).score).toBe(-1);
+    // Mélenchon : Q4 A, Q14 B, Q23 A
+    expect(calculerProximite(melenchon, rep({ 4: "A", 14: "B", 23: "A" })).score).toBe(1);
+    expect(calculerProximite(melenchon, rep({ 4: "B", 14: "A", 23: "B" })).score).toBe(-1);
   });
 
   it("pondère par l'importance", () => {
-    const r: Reponses = { 3: { choix: "A", poids: 3 }, 11: { choix: "A", poids: 1 } }; // accord (3) puis désaccord (1)
+    const r: Reponses = { 4: { choix: "A", poids: 3 }, 14: { choix: "A", poids: 1 } }; // accord (3) puis désaccord (1)
     expect(calculerProximite(melenchon, r).score).toBe((3 - 1) / 4);
   });
 
   it("écarte une position non documentée : jamais un désaccord", () => {
-    const p = calculerProximite(melenchon, rep({ 3: "A", 8: "A", 21: "B" })); // 8 et 21 non documentées
+    const p = calculerProximite(melenchon, rep({ 4: "A", 11: "A", 24: "B" })); // 11 et 24 non documentées
     expect(p.documentees).toBe(1);
     expect(p.repondues).toBe(3);
     expect(p.score).toBe(1);
   });
 
   it("score nul (null) quand aucune question répondue n'est documentée", () => {
-    expect(calculerProximite(melenchon, rep({ 8: "A" })).score).toBeNull();
+    expect(calculerProximite(melenchon, rep({ 11: "A" })).score).toBeNull();
     expect(calculerProximite(melenchon, {}).score).toBeNull();
   });
 
   it("un candidat sous le seuil de couverture n'est pas classé mais reste listé", () => {
-    const { classes, autres } = classerBoussole(rep({ 5: "A", 3: "A" })); // aucune couverture >= seuil pour la plupart
+    const { classes, autres } = classerBoussole(rep({ 6: "A", 4: "A" })); // aucune couverture >= seuil pour la plupart
     expect(classes.every((p) => p.documentees >= SEUIL_COUVERTURE)).toBe(true);
     expect(classes.length + autres.length).toBe(CANDIDATS.length);
   });
 
   it("l'indice ramène l'accord vers zéro quand peu de questions sont documentées", () => {
     // 3 accords d'importance 2 : accord brut +1, indice 6 / (6 + K)
-    const p = calculerProximite(melenchon, rep({ 3: "A", 11: "B", 20: "A" }));
+    const p = calculerProximite(melenchon, rep({ 4: "A", 14: "B", 23: "A" }));
     expect(p.score).toBe(1);
     expect(p.indice).toBeCloseTo(6 / (6 + K_PRUDENCE));
     expect(calculerProximite(melenchon, {}).indice).toBeNull();
@@ -115,7 +115,7 @@ describe("calcul de proximité", () => {
   });
 
   it("classe par indice de proximité décroissant, égalités par ordre alphabétique", () => {
-    const { classes } = classerBoussole(rep({ 3: "A", 11: "B", 20: "A", 5: "B", 7: "B", 4: "B", 18: "A", 6: "B", 13: "B" }));
+    const { classes } = classerBoussole(rep({ 4: "A", 14: "B", 23: "A", 6: "B", 10: "B", 5: "B", 21: "A", 7: "B", 16: "B" }));
     for (let i = 1; i < classes.length; i++) {
       const [a, b] = [classes[i - 1], classes[i]];
       expect(a.indice! >= b.indice!).toBe(true);
@@ -124,7 +124,7 @@ describe("calcul de proximité", () => {
   });
 
   it("chaque détail porte sa source principale et son niveau de validation", () => {
-    const p = calculerProximite(melenchon, rep({ 3: "A" }));
+    const p = calculerProximite(melenchon, rep({ 4: "A" }));
     expect(p.details).toHaveLength(1);
     expect(p.details[0].sources[0].url).toMatch(/^https?:\/\//);
     expect(["officielle", "recoupee", "unique"]).toContain(p.details[0].validation);
@@ -136,9 +136,9 @@ describe("priorités déduites de la boussole", () => {
     const r: Reponses = {
       1: { choix: "A", poids: 1 }, // Pouvoir d'achat
       2: { choix: "B", poids: 3 }, // Pouvoir d'achat (plus fort)
-      3: { choix: "A", poids: 2 }, // Retraites
-      4: { choix: null, poids: 3 }, // sans avis : ignorée
-      19: { choix: "A", poids: 3 }, // Éducation : pas un thème du score économique
+      4: { choix: "A", poids: 2 }, // Retraites
+      5: { choix: null, poids: 3 }, // sans avis : ignorée
+      22: { choix: "A", poids: 3 }, // Éducation : pas un thème du score économique
     };
     const poids = poidsThemesDepuisBoussole(r);
     expect(poids["Pouvoir d'achat et économie"]).toBe(3);
