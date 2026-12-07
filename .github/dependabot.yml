@@ -1,0 +1,21 @@
+version: 2
+updates:
+  # Dépendances npm (Next.js, React, outils de test) : une proposition par semaine.
+  # Les correctifs de sécurité sont proposés dès qu'une faille est publiée, quel que soit ce calendrier,
+  # à condition que les alertes Dependabot soient activées dans les réglages du dépôt.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      mises-a-jour-mineures-et-correctifs:
+        update-types:
+          - "minor"
+          - "patch"
+
+  # Actions GitHub utilisées par la CI.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
