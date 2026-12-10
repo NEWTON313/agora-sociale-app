@@ -97,9 +97,9 @@ export interface AvisDonnees {
 }
 
 export const AVIS_DONNEES_REELLES: AvisDonnees = {
-  dateMaj: "2026-11-22",
+  dateMaj: "2026-12-10",
   texte:
-    "Tous les candidats officiellement déclarés selon les médias de référence (franceinfo, LCP, France 24, Le JDD) figurent dans le comparateur, par ordre alphabétique, y compris ceux dont aucune mesure sourcée n'a encore été recensée : leur carte l'indique explicitement (« aucune mesure recensée ») plutôt que d'extrapoler. La liste évolue à chaque nouvelle déclaration ou retrait de candidature : le trombinoscope de franceinfo (mis à jour au 22/10/2026) a permis d'identifier cinq candidatures qui manquaient encore au comparateur — Gilles Platret (maire de Chalon-sur-Saône, déclaré le 8 octobre 2026), Mira Markovic (Parti animaliste), Erwan Rohou (Mouvement écologiste indépendant), Christian Collovati et Augustin Billetdoux — désormais ajoutées ; depuis, le judoka Teddy Riner a annoncé sa candidature le 9 novembre 2026 (franceinfo, LCP, France 24), sans étiquette de parti : il a été ajouté. Dominique de Villepin (La France humaniste) a officialisé sa candidature le 20 novembre 2026 (LCP, France 24) : il a été ajouté. François Ruffin (Debout !) a retiré sa candidature le 21 novembre 2026, sans soutenir aucun autre candidat de gauche encore en lice (franceinfo, LCP, France 24) : il a été retiré du comparateur avec ses mesures et sa position dans la boussole. Aucune candidature n'est encore officiellement validée par le Conseil constitutionnel (parrainages attendus au plus tard le 12/03/2027). La primaire de la gauche socialiste et démocratique (PS/Place publique/GRS) a désigné Raphaël Glucksmann dès le premier tour le 11 octobre 2026 (66,17 % des voix) ; les autres candidats de cette primaire (Olivier Faure, Ségolène Royal, Emmanuel Maurel, Jérôme Guedj), qui ont annoncé soutenir le vainqueur, ont été retirés du comparateur. Marine Le Pen reste candidate du Rassemblement national ; son pourvoi en cassation est en cours, mais une décision n'est pas attendue avant le printemps/été 2027, soit après le premier tour (Jordan Bardella, réélu président du parti le 24 octobre 2026, n'est candidat qu'en cas de retrait de Marine Le Pen). 28 des 37 candidats disposent à ce stade d'au moins une mesure sourcée (melenchon, attal, philippe, retailleau, le-pen, tondelier, bouamrane, dupont-aignan, glucksmann, lalanne, lisnard, platret, riner, roussel, zemmour, branco, kazib et labib en ont plusieurs ; arthaud, asselineau, batho, becht, bertrand, collovati, egger, lassalle, markovic, mathieu en ont une seule) ; les 9 autres (Billetdoux, Durif, Legendre, Mikolajczak, Mlekuz, Philippot, Polony, Rohou, Villepin) n'ont encore aucune mesure sourcée, faute de texte lisible et recoupé dans les sources retenues. Le comparateur l'indique plutôt que d'extrapoler. Chaque mesure indique sa source et son niveau de confiance.",
+    "Tous les candidats officiellement déclarés selon les médias de référence (franceinfo, LCP, France 24, Le JDD) figurent dans le comparateur, par ordre alphabétique, y compris ceux dont aucune mesure sourcée n'a encore été recensée : leur carte l'indique explicitement (« aucune mesure recensée ») plutôt que d'extrapoler. La liste évolue à chaque nouvelle déclaration ou retrait de candidature : le trombinoscope de franceinfo (mis à jour au 22/10/2026) a permis d'identifier cinq candidatures qui manquaient encore au comparateur — Gilles Platret (maire de Chalon-sur-Saône, déclaré le 8 octobre 2026), Mira Markovic (Parti animaliste), Erwan Rohou (Mouvement écologiste indépendant), Christian Collovati et Augustin Billetdoux — désormais ajoutées ; depuis, le judoka Teddy Riner a annoncé sa candidature le 9 novembre 2026 (franceinfo, LCP, France 24), sans étiquette de parti : il a été ajouté. Dominique de Villepin (La France humaniste) a officialisé sa candidature le 20 novembre 2026 (LCP, France 24) : il a été ajouté. François Ruffin (Debout !) a retiré sa candidature le 21 novembre 2026, sans soutenir aucun autre candidat de gauche encore en lice (franceinfo, LCP, France 24) : il a été retiré du comparateur avec ses mesures et sa position dans la boussole. Karim Bouamrane (Parti socialiste, maire de Saint-Ouen) a retiré sa candidature le 3 décembre 2026 et a annoncé son soutien à Raphaël Glucksmann (franceinfo, France 24, Le JDD) : il a été retiré du comparateur avec ses mesures et sa position dans la boussole. Aucune candidature n'est encore officiellement validée par le Conseil constitutionnel (parrainages attendus au plus tard le 12/03/2027). La primaire de la gauche socialiste et démocratique (PS/Place publique/GRS) a désigné Raphaël Glucksmann dès le premier tour le 11 octobre 2026 (66,17 % des voix) ; les autres candidats de cette primaire (Olivier Faure, Ségolène Royal, Emmanuel Maurel, Jérôme Guedj), qui ont annoncé soutenir le vainqueur, ont été retirés du comparateur. Marine Le Pen reste candidate du Rassemblement national ; son pourvoi en cassation est en cours, mais une décision n'est pas attendue avant le printemps/été 2027, soit après le premier tour (Jordan Bardella, réélu président du parti le 24 octobre 2026, n'est candidat qu'en cas de retrait de Marine Le Pen). 27 des 36 candidats disposent à ce stade d'au moins une mesure sourcée (melenchon, attal, philippe, retailleau, le-pen, tondelier, dupont-aignan, glucksmann, lalanne, lisnard, platret, riner, roussel, zemmour, branco, kazib et labib en ont plusieurs ; arthaud, asselineau, batho, becht, bertrand, collovati, egger, lassalle, markovic, mathieu en ont une seule) ; les 9 autres (Billetdoux, Durif, Legendre, Mikolajczak, Mlekuz, Philippot, Polony, Rohou, Villepin) n'ont encore aucune mesure sourcée, faute de texte lisible et recoupé dans les sources retenues. Le comparateur l'indique plutôt que d'extrapoler. Chaque mesure indique sa source et son niveau de confiance.",
 
 };
 
@@ -1404,49 +1404,6 @@ export const CANDIDATS: Candidat[] = [
     nom: "Augustin Billetdoux",
     parti: "Divers",
     mesures: [],
-  },
-  {
-    id: "bouamrane",
-    nom: "Karim Bouamrane",
-    parti: "Parti socialiste",
-    mesures: [
-      {
-        id: "kb-retraite-65-ans",
-        theme: "Retraites et modèle social",
-        titre: "Départ à la retraite à 65 ans, sauf pour les métiers pénibles",
-        resumeOfficiel:
-          "Dans son livre-programme « L'Espoir ou le Mépris » (Plon) et lors de la présentation de son projet le 4 novembre 2026 à Saint-Ouen, Karim Bouamrane propose de porter l'âge légal de départ à la retraite à 65 ans, à l'exception des métiers sans pénibilité reconnue, afin de « rééquilibrer les comptes publics ». Le nombre d'annuités de cotisation, le calendrier de montée en charge et le chiffrage budgétaire ne sont pas précisés à ce stade.",
-        sourceOfficielle:
-          "https://www.lejdd.fr/politique/nouvel-ouvrage-de-jordan-bardella-francois-ruffin-2027-les-4-infos-dont-vous-allez-entendre-parler-demain-187692",
-        niveauConfiance: "annonce",
-        noteConfiance:
-          "Mesure phare annoncée lors du lancement de son livre-programme, rapportée par Le JDD (4 novembre 2026) ; aucune précision publique sur les annuités de cotisation, le calendrier ou le chiffrage budgétaire du gain attendu.",
-        impactParClasse: {
-          populaires: { score: -1, avantages: ["Les métiers reconnus pénibles, plus représentés dans cette catégorie, resteraient exemptés du report à 65 ans"], risques: ["Pour les métiers non reconnus pénibles de cette catégorie, le report de l'âge légal au-delà de 64 ans retarde directement le départ à la retraite"], angleMort: "Les critères précis de reconnaissance de la pénibilité ouvrant droit à une exemption ne sont pas publiés." },
-          moyennes: { score: -1, avantages: [], risques: ["Report d'au moins un an par rapport à l'âge légal actuel de 64 ans pour les carrières standards non reconnues pénibles"], angleMort: "Le calendrier précis de montée en charge vers 65 ans n'est pas détaillé publiquement." },
-          aisees: { score: 0, avantages: [], risques: [], angleMort: "Les carrières à études longues de cette catégorie atteignent souvent l'âge légal actuel avec moins d'annuités ; l'effet net du seul report d'âge, sans détail sur les annuités, n'est pas chiffré." },
-          retraites: { score: 0, avantages: [], risques: [], angleMort: "L'objectif annoncé de « rééquilibrer les comptes publics » n'est accompagné d'aucun chiffrage budgétaire public permettant d'évaluer un effet sur le financement des pensions déjà versées." },
-        },
-      },
-      {
-        id: "kb-fonds-souverain",
-        theme: "Souveraineté et industrie",
-        titre: "Fonds souverain de 100 milliards d'euros financé par un impôt sur la fortune immobilière",
-        resumeOfficiel:
-          "Le maire socialiste de Saint-Ouen propose de créer un fonds souverain doté de 100 milliards d'euros pour investir dans l'économie française, financé en grande partie par un impôt sur la fortune immobilière qu'il évalue à environ 2 milliards d'euros de recettes annuelles.",
-        sourceOfficielle:
-          "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/l-invite-politique-du-mercredi-24-juin-2026_8043938.html",
-        niveauConfiance: "annonce",
-        noteConfiance:
-          "Proposition chiffrée annoncée lors d'une interview politique sur franceinfo ; le mécanisme précis de l'impôt sur la fortune immobilière et les modalités d'investissement du fonds ne sont pas détaillés publiquement à ce stade.",
-        impactParClasse: {
-          populaires: { score: 0, avantages: ["Un fonds souverain d'investissement pourrait financer des emplois industriels, dont bénéficient statistiquement aussi les catégories populaires"], risques: [], angleMort: "Aucun chiffrage public des secteurs ou emplois concrètement visés par les investissements du fonds." },
-          moyennes: { score: 0, avantages: [], risques: [], angleMort: "Le fonds est présenté comme un outil d'investissement national ; son effet concret sur l'emploi ou les revenus de cette catégorie n'est pas chiffré." },
-          aisees: { score: -1, avantages: [], risques: ["Catégorie directement concernée par le nouvel impôt sur la fortune immobilière cité pour financer le fonds"], angleMort: "Le barème exact de cet impôt et son rendement réel (chiffré à environ 2 milliards d'euros par le candidat, bien inférieur aux 100 milliards visés pour le fonds) ne sont pas précisés publiquement." },
-          retraites: { score: 0, avantages: [], risques: ["Les retraités propriétaires d'un bien immobilier de valeur élevée pourraient être concernés par le nouvel impôt, dans une mesure non précisée"], angleMort: "Aucun seuil d'imposition ni mode de calcul n'est public à ce stade." },
-        },
-      },
-    ],
   },
   {
     id: "branco",
