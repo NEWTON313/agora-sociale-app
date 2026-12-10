@@ -124,7 +124,6 @@ export const POSITIONS: Position[] = [
       },
     ],
   },
-  { candidat: "bouamrane", question: 4, choix: "B", mesureId: "kb-retraite-65-ans" },
   // 5 — capitalisation
   {
     candidat: "retailleau", question: 5, choix: "A", mesureId: "br-retraites",
