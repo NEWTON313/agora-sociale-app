@@ -21,8 +21,8 @@ const BENTO = [
   },
   {
     surtitre: "Sources",
-    titre: "Chaque position a sa source",
-    texte: "Chaque mesure renvoie à son article de presse ou à son programme.",
+    titre: "Chaque mesure cite sa source",
+    texte: "Chaque mesure indique l'article de presse ou le programme sur lequel elle s'appuie.",
     span: "md:col-span-2",
   },
   {
