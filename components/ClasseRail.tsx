@@ -13,10 +13,10 @@ interface Props {
 // mêmes valeurs que tailwind.config.js (à terme, lib/data.ts pourrait exposer
 // directement les valeurs hex pour éviter cette duplication).
 const COULEURS: Record<ClasseId, { fg: string; bg: string }> = {
-  populaires: { fg: "#3d5a78", bg: "#e2e8ee" },
-  moyennes: { fg: "#566f4d", bg: "#e6ebe3" },
-  aisees: { fg: "#7a4258", bg: "#eee2e6" },
-  retraites: { fg: "#9c7539", bg: "#f1e8d7" },
+  populaires: { fg: "var(--c-populaires)", bg: "var(--c-populaires-bg)" },
+  moyennes: { fg: "var(--c-moyennes)", bg: "var(--c-moyennes-bg)" },
+  aisees: { fg: "var(--c-aisees)", bg: "var(--c-aisees-bg)" },
+  retraites: { fg: "var(--c-retraites)", bg: "var(--c-retraites-bg)" },
 };
 
 export default function ClasseRail({ classeActive, onChange }: Props) {

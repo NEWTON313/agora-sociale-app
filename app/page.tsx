@@ -46,7 +46,7 @@ export default function HomePage() {
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-48 -right-40 h-[560px] w-[560px] rounded-full opacity-[0.16] blur-3xl"
-          style={{ background: "radial-gradient(circle, #395670 0%, transparent 68%)" }}
+          style={{ background: "radial-gradient(circle, var(--c-accent-bleu-soft) 0%, transparent 68%)" }}
         />
         <div className="relative max-w-[1180px] mx-auto px-6 py-24 max-[900px]:py-16 grid grid-cols-[1fr_420px] gap-16 items-center max-[900px]:grid-cols-1 max-[900px]:gap-12">
           <div>
@@ -74,7 +74,7 @@ export default function HomePage() {
             <div className="mt-11 flex items-center gap-7 flex-wrap animate-rise" style={{ animationDelay: "0.18s" }}>
               <Link
                 href="/simulateur"
-                className="bouton-principal group inline-flex items-center gap-3 text-white font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5"
+                className="bouton-principal group inline-flex items-center gap-3 text-on-accent font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5"
               >
                 Faire le test, 5 minutes
                 <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
@@ -103,7 +103,7 @@ export default function HomePage() {
 
           <div
             aria-hidden="true"
-            className="rounded-2xl bg-white border border-line shadow-premium p-8 animate-rise max-[900px]:max-w-[440px]"
+            className="rounded-2xl bg-paper-raised border border-line shadow-premium p-8 animate-rise max-[900px]:max-w-[440px]"
             style={{ animationDelay: "0.2s" }}
           >
             <div className="font-display text-[0.92rem] font-medium text-ink pb-5 mb-6 border-b border-line">
@@ -168,19 +168,19 @@ export default function HomePage() {
         </Suspense>
       </div>
 
-      <section className="bg-accent-bleu text-white">
+      <section className="bg-accent-bleu text-on-accent">
         <div className="max-w-[1180px] mx-auto px-6 py-20 flex items-center justify-between gap-10 flex-wrap">
           <div>
             <h2 className="font-body font-semibold text-[clamp(1.8rem,3.4vw,2.6rem)] leading-[1.1] tracking-[-0.015em] max-w-[22ch]">
               Et pour vous, que changent ces programmes&nbsp;?
             </h2>
-            <p className="mt-4 text-[1.1rem] text-white/75 max-w-[48ch]">
+            <p className="mt-4 text-[1.1rem] text-on-accent/75 max-w-[48ch]">
               Le calcul se fait dans votre navigateur : rien n&apos;est envoyé, rien n&apos;est conservé.
             </p>
           </div>
           <Link
             href="/simulateur"
-            className="group inline-flex items-center gap-3 bg-white text-accent-bleu font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_32px_-10px_rgba(0,0,0,0.5)]"
+            className="group inline-flex items-center gap-3 bg-paper-raised text-accent-bleu font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_32px_-10px_rgba(0,0,0,0.5)]"
           >
             Faire le test
             <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>

@@ -101,7 +101,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-paper text-ink font-body text-[17px] leading-[1.6]">
         <a
           href="#contenu"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-md focus:bg-accent-bleu focus:px-4 focus:py-3 focus:font-display focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-md focus:bg-accent-bleu focus:px-4 focus:py-3 focus:font-display focus:text-on-accent"
         >
           Aller au contenu
         </a>
@@ -110,7 +110,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           className="h-1 w-full"
           style={{
             background:
-              "linear-gradient(to right, #3d5a78 0%, #3d5a78 25%, #566f4d 25%, #566f4d 50%, #7a4258 50%, #7a4258 75%, #9c7539 75%, #9c7539 100%)",
+              "linear-gradient(to right, var(--c-populaires) 0%, var(--c-populaires) 25%, var(--c-moyennes) 25%, var(--c-moyennes) 50%, var(--c-aisees) 50%, var(--c-aisees) 75%, var(--c-retraites) 75%, var(--c-retraites) 100%)",
           }}
         />
         <header className="sticky top-0 z-[100] border-b border-line bg-paper/85 backdrop-blur-xl">
