@@ -1,6 +1,5 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@config "../tailwind.config.js";
 
 :root {
   /* --font-display, --font-body et --font-mono sont définies par next/font (app/layout.tsx). */
