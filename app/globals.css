@@ -58,6 +58,15 @@ h2 {
     inset 0 1px 0 rgba(255, 255, 255, 0.14),
     0 14px 32px -12px rgba(30, 58, 95, 0.55);
 }
+/* Barres de l'aperçu d'accueil : elles se déploient à l'affichage (désactivé si réduction de mouvement). */
+@keyframes grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.animate-grow {
+  animation: grow 0.9s var(--ease) 0.35s both;
+  transform-origin: center;
+}
 .bouton-principal:hover {
   background-image: linear-gradient(180deg, #2e5485 0%, #254a78 100%);
 }

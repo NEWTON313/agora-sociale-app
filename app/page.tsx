@@ -11,6 +11,34 @@ const EXEMPLE_RESULTAT = [
   { label: "Candidat C", score: "−33 %", width: 17, sens: "neg" as const, detail: "1 accord sur 3 positions documentées" },
 ];
 
+// Atouts du comparateur, en grille « bento » : 4 + 2 sur la première ligne, 3 + 3 sur la seconde.
+const BENTO = [
+  {
+    surtitre: "Neutralité",
+    titre: "Tous les candidats déclarés, dans le même ordre",
+    texte: "Aucun candidat n'est mis en avant. L'ordre est alphabétique par défaut, et une case vide signifie « non documenté » : jamais une extrapolation.",
+    span: "md:col-span-4",
+  },
+  {
+    surtitre: "Sources",
+    titre: "Chaque position a sa source",
+    texte: "Chaque mesure renvoie à son article de presse ou à son programme.",
+    span: "md:col-span-2",
+  },
+  {
+    surtitre: "Confidentialité",
+    titre: "Rien ne quitte votre appareil",
+    texte: "Le calcul se fait dans votre navigateur. Aucun cookie, aucune donnée conservée.",
+    span: "md:col-span-3",
+  },
+  {
+    surtitre: "Impact",
+    titre: "Un effet par catégorie",
+    texte: "L'impact économique estimé est présenté à part, selon votre catégorie sociale.",
+    span: "md:col-span-3",
+  },
+];
+
 export default function HomePage() {
   return (
     <>
@@ -91,7 +119,7 @@ export default function HomePage() {
                   <div className="relative mt-2 h-2.5 rounded-full bg-paper-deep overflow-hidden">
                     <div className="absolute left-1/2 top-0 bottom-0 w-px bg-line-strong" />
                     <div
-                      className={`absolute top-0 bottom-0 ${
+                      className={`animate-grow absolute top-0 bottom-0 ${
                         row.sens === "pos" ? "left-1/2 bg-positif rounded-r-full" : "right-1/2 bg-negatif rounded-l-full"
                       }`}
                       style={{ width: `${row.width}%` }}
@@ -114,6 +142,24 @@ export default function HomePage() {
           <span className="text-ink-faint">(mise à jour du {AVIS_DONNEES_REELLES.dateMaj})</span> — {AVIS_DONNEES_REELLES.texte}
         </div>
       </div>
+
+      <section aria-labelledby="methode-titre" className="max-w-[1180px] mx-auto px-6 pt-20">
+        <h2 id="methode-titre" className="font-body font-semibold text-[clamp(1.6rem,3vw,2.2rem)] leading-[1.1] tracking-[-0.015em] mb-10">
+          Comment le comparateur travaille
+        </h2>
+        <div className="grid grid-cols-6 gap-4 max-[900px]:grid-cols-1">
+          {BENTO.map((carte) => (
+            <article
+              key={carte.titre}
+              className={`group rounded-2xl border border-line bg-paper-raised p-8 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:shadow-elevated col-span-full ${carte.span}`}
+            >
+              <div className="font-display text-[0.8rem] font-medium uppercase tracking-[0.12em] text-accent-bleu">{carte.surtitre}</div>
+              <h3 className="mt-3 font-body text-[1.35rem] font-semibold leading-[1.2] tracking-[-0.01em] text-ink">{carte.titre}</h3>
+              <p className="mt-3 font-display text-[0.95rem] leading-relaxed text-ink-soft">{carte.texte}</p>
+            </article>
+          ))}
+        </div>
+      </section>
 
       <div id="comparateur" className="max-w-[1180px] mx-auto px-6 pt-16 pb-24 scroll-mt-20">
         {/* useSearchParams nécessite un Suspense boundary en App Router */}
