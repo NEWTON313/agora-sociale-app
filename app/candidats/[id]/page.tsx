@@ -6,10 +6,10 @@ import { CANDIDATS_ALPHABETIQUE, CLASSES_SOCIALES, getCandidat } from "@/lib/dat
 import { IMAGE_APERCU } from "@/lib/site";
 
 const COULEURS: Record<string, { fg: string; bg: string }> = {
-  populaires: { fg: "#3d5a78", bg: "#e2e8ee" },
-  moyennes: { fg: "#566f4d", bg: "#e6ebe3" },
-  aisees: { fg: "#7a4258", bg: "#eee2e6" },
-  retraites: { fg: "#9c7539", bg: "#f1e8d7" },
+  populaires: { fg: "var(--c-populaires)", bg: "var(--c-populaires-bg)" },
+  moyennes: { fg: "var(--c-moyennes)", bg: "var(--c-moyennes-bg)" },
+  aisees: { fg: "var(--c-aisees)", bg: "var(--c-aisees-bg)" },
+  retraites: { fg: "var(--c-retraites)", bg: "var(--c-retraites-bg)" },
 };
 
 // Pré-génère une page statique par candidat au build (SSG).
@@ -96,11 +96,11 @@ export default async function FicheCandidatPage({ params }: { params: Promise<{ 
             </div>
             <span
               className="inline-flex items-center gap-2 font-display text-[0.88rem]"
-              style={{ color: mesure.niveauConfiance === "confirme" ? "#326049" : "#6b7280" }}
+              style={{ color: mesure.niveauConfiance === "confirme" ? "var(--c-positif)" : "var(--c-ink-faint)" }}
             >
               <span
                 className="h-1.5 w-1.5 rounded-full"
-                style={{ background: mesure.niveauConfiance === "confirme" ? "#326049" : "#a7aeb9" }}
+                style={{ background: mesure.niveauConfiance === "confirme" ? "var(--c-positif)" : "var(--c-neutre)" }}
               />
               {mesure.niveauConfiance === "confirme" ? "Confirmé par plusieurs médias" : "Annoncé, détails à préciser"}
             </span>

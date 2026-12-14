@@ -17,7 +17,7 @@ export default function Ledger({ impact }: { impact: ImpactClasse | undefined })
   const width = scoreToWidth(score);
   const label =
     score > 0 ? "Impact plutôt favorable" : score < 0 ? "Impact plutôt défavorable" : "Impact neutre ou non déterminant";
-  const couleur = score > 0 ? "#326049" : score < 0 ? "#8f382f" : "#6b7280";
+  const couleur = score > 0 ? "var(--c-positif)" : score < 0 ? "var(--c-negatif)" : "var(--c-ink-faint)";
 
   return (
     <div>

@@ -23,10 +23,10 @@ function decrirePosition(percentile: number): string {
 }
 
 const COULEURS: Record<string, string> = {
-  populaires: "#3d5a78",
-  moyennes: "#566f4d",
-  aisees: "#7a4258",
-  retraites: "#9c7539",
+  populaires: "var(--c-populaires)",
+  moyennes: "var(--c-moyennes)",
+  aisees: "var(--c-aisees)",
+  retraites: "var(--c-retraites)",
 };
 
 function ReglePercentile({ percentile }: { percentile: number }) {
@@ -35,15 +35,15 @@ function ReglePercentile({ percentile }: { percentile: number }) {
     <div className="my-5">
       <div
         className="relative h-3.5 border border-ink"
-        style={{ background: "linear-gradient(to right, #3d5a78, #566f4d 45%, #7a4258)" }}
+        style={{ background: "linear-gradient(to right, var(--c-populaires), var(--c-moyennes) 45%, var(--c-aisees))" }}
         role="img"
         aria-label={`Votre niveau de vie se situe autour du ${percentile}e percentile de la population`}
       >
         {ticks.map((t) => (
-          <div key={t.percentile} className="absolute top-0 bottom-0 w-px bg-white/60" style={{ left: `${t.percentile}%` }} />
+          <div key={t.percentile} className="absolute top-0 bottom-0 w-px bg-paper-raised/60" style={{ left: `${t.percentile}%` }} />
         ))}
         <div className="absolute -top-2.5 w-0.5 h-[34px] bg-ink" style={{ left: `${percentile}%`, transform: "translateX(-50%)" }}>
-          <div className="absolute -top-5 left-1/2 -translate-x-1/2 font-display text-[0.84rem] font-medium bg-ink text-white px-1.5 py-0.5 whitespace-nowrap">
+          <div className="absolute -top-5 left-1/2 -translate-x-1/2 font-display text-[0.84rem] font-medium bg-ink text-paper px-1.5 py-0.5 whitespace-nowrap">
             Vous
           </div>
         </div>
@@ -58,9 +58,9 @@ function ReglePercentile({ percentile }: { percentile: number }) {
 }
 
 const STYLES_BAREME: Record<StatutBareme, { label: string; couleur: string }> = {
-  definitif: { label: "Paramètre stable", couleur: "#454e5e" },
-  gele: { label: "Vous bénéficiez du gel LFSS 2026", couleur: "#326049" },
-  incertain: { label: "Paramètre incertain — enjeu de 2027", couleur: "#8f382f" },
+  definitif: { label: "Paramètre stable", couleur: "var(--c-ink-soft)" },
+  gele: { label: "Vous bénéficiez du gel LFSS 2026", couleur: "var(--c-positif)" },
+  incertain: { label: "Paramètre incertain — enjeu de 2027", couleur: "var(--c-negatif)" },
 };
 
 function RepereRetraiteBlock({ r }: { r: ResultatClassement }) {
@@ -89,7 +89,7 @@ function ReperesJeunesseBlock({ r }: { r: ResultatClassement }) {
   return (
     <>
       {r.reperesJeunesse.map((repere, i) => (
-        <div key={i} className="text-[0.9rem] bg-paper px-3.5 py-3 mt-4" style={{ borderLeft: "3px solid #3d5a78" }}>
+        <div key={i} className="text-[0.9rem] bg-paper px-3.5 py-3 mt-4" style={{ borderLeft: "3px solid var(--c-populaires)" }}>
           <strong>{repere.titre}</strong>
           <div className="mt-1.5 text-[0.85rem]">{repere.texte}</div>
           <div className="mt-2">
@@ -199,7 +199,7 @@ export default function SimulateurForm({ onContinuer, onPasser }: { onContinuer:
               step={10}
               required
               placeholder="Ex : 2400"
-              className="flex-1 px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu"
+              className="flex-1 px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu"
             />
             <span className="font-display text-[0.95rem] text-ink-soft">€ / mois</span>
           </div>
@@ -211,21 +211,21 @@ export default function SimulateurForm({ onContinuer, onPasser }: { onContinuer:
         <div className="grid gap-4" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))" }}>
           <div className="flex flex-col gap-1.5">
             <label htmlFor="nbAdultes" className="font-display text-[0.95rem] font-medium">Adultes du foyer</label>
-            <input id="nbAdultes" name="nbAdultes" type="number" inputMode="numeric" min={1} max={6} defaultValue={1} required className="px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
+            <input id="nbAdultes" name="nbAdultes" type="number" inputMode="numeric" min={1} max={6} defaultValue={1} required className="px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
           </div>
           <div className="flex flex-col gap-1.5">
             <label htmlFor="nbEnfants14Plus" className="font-display text-[0.95rem] font-medium">Enfants ≥ 14 ans</label>
-            <input id="nbEnfants14Plus" name="nbEnfants14Plus" type="number" inputMode="numeric" min={0} max={8} defaultValue={0} className="px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
+            <input id="nbEnfants14Plus" name="nbEnfants14Plus" type="number" inputMode="numeric" min={0} max={8} defaultValue={0} className="px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
           </div>
           <div className="flex flex-col gap-1.5">
             <label htmlFor="nbEnfantsMoins14" className="font-display text-[0.95rem] font-medium">Enfants &lt; 14 ans</label>
-            <input id="nbEnfantsMoins14" name="nbEnfantsMoins14" type="number" inputMode="numeric" min={0} max={8} defaultValue={0} className="px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
+            <input id="nbEnfantsMoins14" name="nbEnfantsMoins14" type="number" inputMode="numeric" min={0} max={8} defaultValue={0} className="px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
           </div>
         </div>
 
         <div className="flex flex-col gap-1.5">
           <label htmlFor="statutActivite" className="font-display text-[0.95rem] font-medium">Votre situation principale</label>
-          <select id="statutActivite" name="statutActivite" required className="px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu">
+          <select id="statutActivite" name="statutActivite" required className="px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu">
             <option value="emploi_salarie">Salarié·e en emploi</option>
             <option value="independant">Indépendant·e / profession libérale</option>
             <option value="retraite">Retraité·e</option>
@@ -246,7 +246,7 @@ export default function SimulateurForm({ onContinuer, onPasser }: { onContinuer:
             placeholder="Ex : 1978"
             value={anneeNaissance}
             onChange={(e) => setAnneeNaissance(e.target.value)}
-            className="px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu"
+            className="px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu"
           />
           <p className="text-[0.8rem] text-ink-soft">
             Sert uniquement à indiquer votre âge légal de départ à la retraite applicable aujourd&apos;hui — un
@@ -259,7 +259,7 @@ export default function SimulateurForm({ onContinuer, onPasser }: { onContinuer:
             <label htmlFor="trimestreNaissance" className="font-display text-[0.95rem] font-medium">
               Vous êtes né·e en 1965 — précisez :
             </label>
-            <select id="trimestreNaissance" name="trimestreNaissance" className="px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu">
+            <select id="trimestreNaissance" name="trimestreNaissance" className="px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu">
               <option value="q1">Entre janvier et mars 1965</option>
               <option value="q2_4">Entre avril et décembre 1965</option>
             </select>
@@ -270,13 +270,13 @@ export default function SimulateurForm({ onContinuer, onPasser }: { onContinuer:
         <div className="flex flex-col gap-1.5">
           <label htmlFor="patrimoineNet" className="font-display text-[0.95rem] font-medium">Patrimoine net estimé (optionnel)</label>
           <div className="flex items-center gap-2">
-            <input id="patrimoineNet" name="patrimoineNet" type="number" inputMode="numeric" min={0} step={1000} placeholder="Ex : 150000" className="flex-1 px-4 py-3 border border-line-strong bg-white rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
+            <input id="patrimoineNet" name="patrimoineNet" type="number" inputMode="numeric" min={0} step={1000} placeholder="Ex : 150000" className="flex-1 px-4 py-3 border border-line-strong bg-paper-raised rounded-lg transition-shadow focus:shadow-[0_0_0_3px_rgba(16,19,26,0.08)] focus:outline-none focus:border-accent-bleu" />
             <span className="font-display text-[0.95rem] text-ink-soft">€</span>
           </div>
           <p className="text-[0.8rem] text-ink-soft">Immobilier, épargne, placements, moins les dettes. Laissez vide si vous préférez ne pas répondre.</p>
         </div>
 
-        <button type="submit" className="self-start font-display font-medium text-[1.05rem] px-9 py-4 bg-accent-bleu text-white rounded-md shadow-[0_14px_32px_-10px_rgba(30,58,95,0.55)] transition-all duration-300 hover:bg-accent-bleu-soft hover:-translate-y-0.5 active:translate-y-0">
+        <button type="submit" className="self-start font-display font-medium text-[1.05rem] px-9 py-4 bg-accent-bleu text-on-accent rounded-md shadow-[0_14px_32px_-10px_rgba(30,58,95,0.55)] transition-all duration-300 hover:bg-accent-bleu-soft hover:-translate-y-0.5 active:translate-y-0">
           Calculer ma catégorie
         </button>
         <p className="text-[0.85rem] text-ink-soft">
@@ -301,7 +301,7 @@ export default function SimulateurForm({ onContinuer, onPasser }: { onContinuer:
             <button
               type="button"
               onClick={() => onContinuer(resultat)}
-              className="font-display font-medium text-[1.05rem] px-9 py-4 bg-accent-bleu text-white rounded-md shadow-[0_14px_32px_-10px_rgba(30,58,95,0.55)] transition-all duration-300 hover:bg-accent-bleu-soft hover:-translate-y-0.5"
+              className="font-display font-medium text-[1.05rem] px-9 py-4 bg-accent-bleu text-on-accent rounded-md shadow-[0_14px_32px_-10px_rgba(30,58,95,0.55)] transition-all duration-300 hover:bg-accent-bleu-soft hover:-translate-y-0.5"
             >
               Passer à l&apos;étape 2 →
             </button>

@@ -68,7 +68,7 @@ export default function JeunessePage() {
         <h2 className="text-[1.7rem] mb-6">4. Argumentaire — l&apos;abattement Smic jeunes</h2>
         <div className="grid gap-5 max-sm:!grid-cols-1" style={{ gridTemplateColumns: "1fr 1fr" }}>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#326049" }}>Pour le maintien</div>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-positif)" }}>Pour le maintien</div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
               <li>Réduit le coût d&apos;embauche d&apos;un jeune sans expérience</li>
               <li>Reflète une productivité initiale plus faible, selon ses défenseurs</li>
@@ -76,7 +76,7 @@ export default function JeunessePage() {
             </ul>
           </div>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#8f382f" }}>Pour la suppression</div>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-negatif)" }}>Pour la suppression</div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
               <li>Perçu comme une discrimination par l&apos;âge à travail identique</li>
               <li>L&apos;écart disparaît après 6 mois : effet incitatif limité dans le temps</li>
@@ -90,7 +90,7 @@ export default function JeunessePage() {
         <h2 className="text-[1.7rem] mb-6">5. Argumentaire — la condition d&apos;âge du RSA</h2>
         <div className="grid gap-5 max-sm:!grid-cols-1" style={{ gridTemplateColumns: "1fr 1fr" }}>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#326049" }}>Pour maintenir 25 ans</div>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-positif)" }}>Pour maintenir 25 ans</div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
               <li>Le RSA vise des personnes déjà installées dans la vie active ; les 18-24 ans relèveraient de dispositifs jeunesse dédiés</li>
               <li>Crainte d&apos;une désincitation aux études ou à l&apos;insertion rapide</li>
@@ -98,7 +98,7 @@ export default function JeunessePage() {
             </ul>
           </div>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#8f382f" }}>Pour l&apos;ouvrir dès 18 ans</div>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-negatif)" }}>Pour l&apos;ouvrir dès 18 ans</div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
               <li>Incohérence de statut : majeur pour les devoirs, exclu d&apos;un minimum social avant 25 ans</li>
               <li>Rapports associatifs (CNLE) documentant une pauvreté élevée chez les 18-24 ans non couverts</li>
