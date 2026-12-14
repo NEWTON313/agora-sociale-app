@@ -2,6 +2,7 @@ name: Fusion automatique Dependabot
 
 # Fusionne seulement les mises à jour mineures et correctives (et les actions GitHub de même niveau),
 # une fois la vérification « verifier » passée. Les mises à jour majeures restent manuelles.
+# Pendant le gel électoral (.github/gel-election.json), rien n'est fusionné automatiquement.
 on: pull_request_target
 
 permissions:
@@ -13,6 +14,15 @@ jobs:
     if: github.event.pull_request.user.login == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
+      # Le code de référence est celui de la branche principale, jamais celui de la PR.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Vérifier si le gel électoral est actif
+        id: gel
+        run: echo "actif=$(node .github/scripts/gel-actif.js)" >> "$GITHUB_OUTPUT"
+
       - name: Lire le type de mise à jour
         id: meta
         uses: dependabot/fetch-metadata@v2
@@ -20,7 +30,7 @@ jobs:
           github-token: "${{ secrets.GITHUB_TOKEN }}"
 
       - name: Activer la fusion automatique si mineure ou corrective
-        if: steps.meta.outputs.update-type == 'version-update:semver-minor' || steps.meta.outputs.update-type == 'version-update:semver-patch'
+        if: steps.gel.outputs.actif == 'non' && (steps.meta.outputs.update-type == 'version-update:semver-minor' || steps.meta.outputs.update-type == 'version-update:semver-patch')
         run: gh pr merge --auto --merge "$PR_URL"
         env:
           PR_URL: ${{ github.event.pull_request.html_url }}
