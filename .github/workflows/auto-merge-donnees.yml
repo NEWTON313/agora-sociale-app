@@ -1,0 +1,52 @@
+name: Fusion automatique des mises à jour de données
+
+# Fusionne seules les mises à jour de la routine de données qui ajoutent du contenu sourcé
+# (voir .github/scripts/evaluer-maj-donnees.js). Tout le reste reste à relire à la main.
+on: pull_request_target
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  evaluer:
+    if: startsWith(github.head_ref, 'maj-donnees-')
+    runs-on: ubuntu-latest
+    steps:
+      # Le code de référence est celui de la branche principale, jamais celui de la PR.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Lister les fichiers modifiés
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+        run: gh api --paginate "repos/$REPO/pulls/$PR/files" --jq '.[]' > "$RUNNER_TEMP/fichiers.jsonl"
+
+      - name: Décider
+        id: decision
+        env:
+          BRANCHE: ${{ github.head_ref }}
+        run: |
+          if node .github/scripts/evaluer-maj-donnees.js "$RUNNER_TEMP/fichiers.jsonl" "$BRANCHE" | tee "$RUNNER_TEMP/decision.txt"; then
+            echo "accepte=oui" >> "$GITHUB_OUTPUT"
+          else
+            echo "accepte=non" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Activer la fusion automatique
+        if: steps.decision.outputs.accepte == 'oui'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: gh pr merge --auto --merge "$PR_URL"
+
+      - name: Signaler qu'une relecture est nécessaire
+        if: steps.decision.outputs.accepte == 'non'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+        run: |
+          gh pr comment "$PR_URL" --body "Fusion automatique non appliquée : cette mise à jour demande une relecture humaine. Détail : $(cat "$RUNNER_TEMP/decision.txt")"
