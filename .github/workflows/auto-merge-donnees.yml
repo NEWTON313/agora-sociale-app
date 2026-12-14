@@ -2,6 +2,7 @@ name: Fusion automatique des mises à jour de données
 
 # Fusionne seules les mises à jour de la routine de données qui ajoutent du contenu sourcé
 # (voir .github/scripts/evaluer-maj-donnees.js). Tout le reste reste à relire à la main.
+# Pendant le gel électoral (.github/gel-election.json), rien n'est fusionné automatiquement.
 on: pull_request_target
 
 permissions:
@@ -30,11 +31,15 @@ jobs:
         env:
           BRANCHE: ${{ github.head_ref }}
         run: |
-          if node .github/scripts/evaluer-maj-donnees.js "$RUNNER_TEMP/fichiers.jsonl" "$BRANCHE" | tee "$RUNNER_TEMP/decision.txt"; then
-            echo "accepte=oui" >> "$GITHUB_OUTPUT"
+          if [ "$(node .github/scripts/gel-actif.js)" = "oui" ]; then
+            echo "REFUSÉ : gel électoral actif (voir .github/gel-election.json)" > "$RUNNER_TEMP/decision.txt"
+            code=1
           else
-            echo "accepte=non" >> "$GITHUB_OUTPUT"
+            node .github/scripts/evaluer-maj-donnees.js "$RUNNER_TEMP/fichiers.jsonl" "$BRANCHE" > "$RUNNER_TEMP/decision.txt"
+            code=$?
           fi
+          cat "$RUNNER_TEMP/decision.txt"
+          if [ "$code" -eq 0 ]; then echo "accepte=oui" >> "$GITHUB_OUTPUT"; else echo "accepte=non" >> "$GITHUB_OUTPUT"; fi
 
       - name: Activer la fusion automatique
         if: steps.decision.outputs.accepte == 'oui'
