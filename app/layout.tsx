@@ -115,7 +115,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <header className="sticky top-0 z-[100] border-b border-line bg-paper/85 backdrop-blur-xl">
           <div className="max-w-[1180px] mx-auto px-6 flex items-center justify-between flex-wrap gap-x-10 py-2 sm:py-3">
-            <Link href="/" className="font-body text-[1.55rem] font-semibold tracking-[-0.02em] no-underline">
+            <Link href="/" className="inline-flex min-h-[44px] items-center font-body text-[1.55rem] font-semibold tracking-[-0.02em] no-underline">
               <span className="text-accent-bleu">Mon</span> <span className="text-ink">Choix 2027</span>
             </Link>
             <nav
@@ -149,11 +149,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
             <div className="flex flex-col gap-2 font-display text-[0.92rem] text-ink-faint">
               <div>Projet citoyen · Présidentielle 2027</div>
-              <div className="flex flex-wrap gap-x-5 gap-y-2">
-                <Link href="/methodologie" className="underline underline-offset-4 hover:text-ink">Méthodologie</Link>
-                <Link href="/transparence" className="underline underline-offset-4 hover:text-ink">Transparence</Link>
-                <Link href="/mentions-legales" className="underline underline-offset-4 hover:text-ink">Mentions légales</Link>
-              </div>
+              <nav aria-label="Pied de page" className="flex flex-wrap gap-x-2 gap-y-1">
+                <Link href="/methodologie" className="inline-flex min-h-[44px] items-center px-1 underline underline-offset-4 hover:text-ink">Méthodologie</Link>
+                <Link href="/transparence" className="inline-flex min-h-[44px] items-center px-1 underline underline-offset-4 hover:text-ink">Transparence</Link>
+                <Link href="/mentions-legales" className="inline-flex min-h-[44px] items-center px-1 underline underline-offset-4 hover:text-ink">Mentions légales</Link>
+              </nav>
             </div>
           </div>
         </footer>

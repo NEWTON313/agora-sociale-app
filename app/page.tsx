@@ -46,7 +46,7 @@ export default function HomePage() {
             <div className="mt-11 flex items-center gap-7 flex-wrap animate-rise" style={{ animationDelay: "0.18s" }}>
               <Link
                 href="/simulateur"
-                className="group inline-flex items-center gap-3 bg-accent-bleu text-white font-display font-medium text-[1.05rem] px-8 py-4 rounded-md shadow-[0_14px_32px_-10px_rgba(30,58,95,0.55)] transition-all duration-300 hover:bg-accent-bleu-soft hover:-translate-y-0.5"
+                className="bouton-principal group inline-flex items-center gap-3 text-white font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5"
               >
                 Faire le test, 5 minutes
                 <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>

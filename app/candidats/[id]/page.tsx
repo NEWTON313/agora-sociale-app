@@ -96,7 +96,7 @@ export default async function FicheCandidatPage({ params }: { params: Promise<{ 
             </div>
             <span
               className="inline-flex items-center gap-2 font-display text-[0.88rem]"
-              style={{ color: mesure.niveauConfiance === "confirme" ? "#326049" : "#6b7280" }}
+              style={{ color: mesure.niveauConfiance === "confirme" ? "#326049" : "#5c6370" }}
             >
               <span
                 className="h-1.5 w-1.5 rounded-full"

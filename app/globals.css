@@ -42,6 +42,26 @@ body::before {
 
 .mono-nums { font-feature-settings: "tnum" 1, "zero" 1; }
 
+/* Finitions premium : titres aux lignes équilibrées, sélection couleur papier,
+   bouton principal en dégradé bleu profond avec reflet intérieur. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+::selection {
+  background: #e7dcc4;
+  color: #10131a;
+}
+.bouton-principal {
+  background-image: linear-gradient(180deg, #27497a 0%, #1e3a5f 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 14px 32px -12px rgba(30, 58, 95, 0.55);
+}
+.bouton-principal:hover {
+  background-image: linear-gradient(180deg, #2e5485 0%, #254a78 100%);
+}
+
 :focus-visible {
   outline: 2px solid #1e3a5f;
   outline-offset: 2px;
