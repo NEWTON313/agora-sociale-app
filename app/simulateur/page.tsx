@@ -16,7 +16,7 @@ export default function SimulateurPage() {
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-48 -right-40 h-[480px] w-[480px] rounded-full opacity-[0.14] blur-3xl"
-          style={{ background: "radial-gradient(circle, #395670 0%, transparent 68%)" }}
+          style={{ background: "radial-gradient(circle, var(--c-accent-bleu-soft) 0%, transparent 68%)" }}
         />
         {/* Introduction volontairement courte : le premier champ doit être visible sans défiler sur téléphone. */}
         <div className="relative max-w-[760px] mx-auto px-6 py-10 max-sm:py-7">

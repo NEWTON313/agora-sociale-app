@@ -66,12 +66,6 @@ export const POSITIONS: Position[] = [
     ],
   },
   {
-    candidat: "tondelier", question: 1, choix: "A", mesureId: "mt-smic",
-    dateSource: "2026-08-27",
-    citation: "les Ecologistes porteront un SMIC à 2 000 euros brut",
-    recoupements: [{ url: "https://lcp.fr/actualites/presidentielle-2027-ce-qu-il-faut-retenir-du-premier-debat-entre-les-candidats-440670", type: "presse", date: "2026-08-27", citation: "un Smic à 2.000 euros brut" }],
-  },
-  {
     candidat: "melenchon", question: 1, choix: "A", mesureId: "jlm-smic-1700",
     dateSource: "2026-11-06",
     citation: "augmenter immédiatement le Smic à 1700 euros nets",
@@ -318,23 +312,11 @@ export const POSITIONS: Position[] = [
   },
   // Ajouts du 2026-11-21 : positions établies par le programme officiel ou recoupées par deux médias
   {
-    candidat: "tondelier", question: 2, choix: "B", mesureId: "mt-heritages",
-    dateSource: "2026-08-27",
-    citation: "La 'grande transmission' doit financer la 'grande transition'",
-    recoupements: [{ url: "https://www.franceinfo.fr/elections/presidentielle/surtaxer-les-mega-heritages-ou-reduire-les-droits-de-succession-le-debat-fiscal-qui-divise-la-gauche-et-la-droite-pour-la-presidentielle_8163758.html", type: "presse", date: "2026-08-27", citation: "une hausse de la contribution sur les héritages de plus de 4 millions d'euros" }],
-  },
-  {
     candidat: "le-pen", question: 4, choix: "A", mesureId: "mlp-retraites",
     recoupements: [
       { url: "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html", type: "presse", date: "2026-09-30", citation: "à 62 ans, voire 60 ans" },
       { url: "https://www.france24.com/fr/france/20260827-premier-d%C3%A9bat-de-la-pr%C3%A9sidentielle-2027-les-principales-propositions-des-candidats", type: "presse", date: "2026-08-27", citation: "à 42 ans de cotisations et un âge légal de 62 ans" },
     ],
-  },
-  {
-    candidat: "tondelier", question: 4, choix: "A", mesureId: "mt-retraites",
-    dateSource: "2026-09-30",
-    citation: "On revient mécaniquement à 62 ans en un trait de plume",
-    recoupements: [{ url: "https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751", type: "presse", date: "2026-09-16" }],
   },
   {
     candidat: "attal", question: 5, choix: "A", mesureId: "ga-retraites",

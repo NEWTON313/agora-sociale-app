@@ -11,6 +11,34 @@ const EXEMPLE_RESULTAT = [
   { label: "Candidat C", score: "−33 %", width: 17, sens: "neg" as const, detail: "1 accord sur 3 positions documentées" },
 ];
 
+// Atouts du comparateur, en grille « bento » : 4 + 2 sur la première ligne, 3 + 3 sur la seconde.
+const BENTO = [
+  {
+    surtitre: "Neutralité",
+    titre: "Tous les candidats déclarés, dans le même ordre",
+    texte: "Aucun candidat n'est mis en avant. L'ordre est alphabétique par défaut, et une case vide signifie « non documenté » : jamais une extrapolation.",
+    span: "md:col-span-4",
+  },
+  {
+    surtitre: "Sources",
+    titre: "Chaque mesure cite sa source",
+    texte: "Chaque mesure indique l'article de presse ou le programme sur lequel elle s'appuie.",
+    span: "md:col-span-2",
+  },
+  {
+    surtitre: "Confidentialité",
+    titre: "Rien ne quitte votre appareil",
+    texte: "Le calcul se fait dans votre navigateur. Aucun cookie, aucune donnée conservée.",
+    span: "md:col-span-3",
+  },
+  {
+    surtitre: "Impact",
+    titre: "Un effet par catégorie",
+    texte: "L'impact économique estimé est présenté à part, selon votre catégorie sociale.",
+    span: "md:col-span-3",
+  },
+];
+
 export default function HomePage() {
   return (
     <>
@@ -18,7 +46,7 @@ export default function HomePage() {
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-48 -right-40 h-[560px] w-[560px] rounded-full opacity-[0.16] blur-3xl"
-          style={{ background: "radial-gradient(circle, #395670 0%, transparent 68%)" }}
+          style={{ background: "radial-gradient(circle, var(--c-accent-bleu-soft) 0%, transparent 68%)" }}
         />
         <div className="relative max-w-[1180px] mx-auto px-6 py-24 max-[900px]:py-16 grid grid-cols-[1fr_420px] gap-16 items-center max-[900px]:grid-cols-1 max-[900px]:gap-12">
           <div>
@@ -46,7 +74,7 @@ export default function HomePage() {
             <div className="mt-11 flex items-center gap-7 flex-wrap animate-rise" style={{ animationDelay: "0.18s" }}>
               <Link
                 href="/simulateur"
-                className="group inline-flex items-center gap-3 bg-accent-bleu text-white font-display font-medium text-[1.05rem] px-8 py-4 rounded-md shadow-[0_14px_32px_-10px_rgba(30,58,95,0.55)] transition-all duration-300 hover:bg-accent-bleu-soft hover:-translate-y-0.5"
+                className="bouton-principal group inline-flex items-center gap-3 text-on-accent font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5"
               >
                 Faire le test, 5 minutes
                 <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>
@@ -75,7 +103,7 @@ export default function HomePage() {
 
           <div
             aria-hidden="true"
-            className="rounded-2xl bg-white border border-line shadow-premium p-8 animate-rise max-[900px]:max-w-[440px]"
+            className="rounded-2xl bg-paper-raised border border-line shadow-premium p-8 animate-rise max-[900px]:max-w-[440px]"
             style={{ animationDelay: "0.2s" }}
           >
             <div className="font-display text-[0.92rem] font-medium text-ink pb-5 mb-6 border-b border-line">
@@ -91,7 +119,7 @@ export default function HomePage() {
                   <div className="relative mt-2 h-2.5 rounded-full bg-paper-deep overflow-hidden">
                     <div className="absolute left-1/2 top-0 bottom-0 w-px bg-line-strong" />
                     <div
-                      className={`absolute top-0 bottom-0 ${
+                      className={`animate-grow absolute top-0 bottom-0 ${
                         row.sens === "pos" ? "left-1/2 bg-positif rounded-r-full" : "right-1/2 bg-negatif rounded-l-full"
                       }`}
                       style={{ width: `${row.width}%` }}
@@ -115,6 +143,24 @@ export default function HomePage() {
         </div>
       </div>
 
+      <section aria-labelledby="methode-titre" className="max-w-[1180px] mx-auto px-6 pt-20">
+        <h2 id="methode-titre" className="font-body font-semibold text-[clamp(1.6rem,3vw,2.2rem)] leading-[1.1] tracking-[-0.015em] mb-10">
+          Comment le comparateur travaille
+        </h2>
+        <div className="grid grid-cols-6 gap-4 max-[900px]:grid-cols-1">
+          {BENTO.map((carte) => (
+            <article
+              key={carte.titre}
+              className={`group rounded-2xl border border-line bg-paper-raised p-8 shadow-card transition-all duration-300 hover:-translate-y-0.5 hover:shadow-elevated col-span-full ${carte.span}`}
+            >
+              <div className="font-display text-[0.8rem] font-medium uppercase tracking-[0.12em] text-accent-bleu">{carte.surtitre}</div>
+              <h3 className="mt-3 font-body text-[1.35rem] font-semibold leading-[1.2] tracking-[-0.01em] text-ink">{carte.titre}</h3>
+              <p className="mt-3 font-display text-[0.95rem] leading-relaxed text-ink-soft">{carte.texte}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <div id="comparateur" className="max-w-[1180px] mx-auto px-6 pt-16 pb-24 scroll-mt-20">
         {/* useSearchParams nécessite un Suspense boundary en App Router */}
         <Suspense fallback={null}>
@@ -122,19 +168,19 @@ export default function HomePage() {
         </Suspense>
       </div>
 
-      <section className="bg-accent-bleu text-white">
+      <section className="bg-accent-bleu text-on-accent">
         <div className="max-w-[1180px] mx-auto px-6 py-20 flex items-center justify-between gap-10 flex-wrap">
           <div>
             <h2 className="font-body font-semibold text-[clamp(1.8rem,3.4vw,2.6rem)] leading-[1.1] tracking-[-0.015em] max-w-[22ch]">
               Et pour vous, que changent ces programmes&nbsp;?
             </h2>
-            <p className="mt-4 text-[1.1rem] text-white/75 max-w-[48ch]">
+            <p className="mt-4 text-[1.1rem] text-on-accent/75 max-w-[48ch]">
               Le calcul se fait dans votre navigateur : rien n&apos;est envoyé, rien n&apos;est conservé.
             </p>
           </div>
           <Link
             href="/simulateur"
-            className="group inline-flex items-center gap-3 bg-white text-accent-bleu font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_32px_-10px_rgba(0,0,0,0.5)]"
+            className="group inline-flex items-center gap-3 bg-paper-raised text-accent-bleu font-display font-medium text-[1.05rem] px-8 py-4 rounded-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_32px_-10px_rgba(0,0,0,0.5)]"
           >
             Faire le test
             <span aria-hidden="true" className="transition-transform duration-300 group-hover:translate-x-1">→</span>

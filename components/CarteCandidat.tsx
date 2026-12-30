@@ -57,9 +57,9 @@ export default function CarteCandidat({ candidat, theme, classeActive }: Props) 
 
             <span
               className="inline-flex items-center gap-2 self-start font-display text-[0.82rem]"
-              style={{ color: confirme ? "#326049" : "#5c6370" }}
+              style={{ color: confirme ? "var(--c-positif)" : "var(--c-ink-faint)" }}
             >
-              <span className="h-1.5 w-1.5 rounded-full" style={{ background: confirme ? "#326049" : "#a7aeb9" }} />
+              <span className="h-1.5 w-1.5 rounded-full" style={{ background: confirme ? "var(--c-positif)" : "var(--c-neutre)" }} />
               {confirme ? "Confirmé par plusieurs médias" : "Annoncé, détails à préciser"}
             </span>
 

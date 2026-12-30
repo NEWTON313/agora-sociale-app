@@ -17,7 +17,7 @@ export default function CandidatsPage() {
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-48 -right-40 h-[480px] w-[480px] rounded-full opacity-[0.14] blur-3xl"
-          style={{ background: "radial-gradient(circle, #395670 0%, transparent 68%)" }}
+          style={{ background: "radial-gradient(circle, var(--c-accent-bleu-soft) 0%, transparent 68%)" }}
         />
         <div className="relative max-w-[1180px] mx-auto px-6 py-20 max-[900px]:py-14">
           <div className="flex items-center gap-2.5 font-display text-[0.95rem] text-ink-faint mb-6">

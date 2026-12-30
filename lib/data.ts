@@ -97,9 +97,9 @@ export interface AvisDonnees {
 }
 
 export const AVIS_DONNEES_REELLES: AvisDonnees = {
-  dateMaj: "2026-12-10",
+  dateMaj: "2026-12-16",
   texte:
-    "Tous les candidats officiellement déclarés selon les médias de référence (franceinfo, LCP, France 24, Le JDD) figurent dans le comparateur, par ordre alphabétique, y compris ceux dont aucune mesure sourcée n'a encore été recensée : leur carte l'indique explicitement (« aucune mesure recensée ») plutôt que d'extrapoler. La liste évolue à chaque nouvelle déclaration ou retrait de candidature : le trombinoscope de franceinfo (mis à jour au 22/10/2026) a permis d'identifier cinq candidatures qui manquaient encore au comparateur — Gilles Platret (maire de Chalon-sur-Saône, déclaré le 8 octobre 2026), Mira Markovic (Parti animaliste), Erwan Rohou (Mouvement écologiste indépendant), Christian Collovati et Augustin Billetdoux — désormais ajoutées ; depuis, le judoka Teddy Riner a annoncé sa candidature le 9 novembre 2026 (franceinfo, LCP, France 24), sans étiquette de parti : il a été ajouté. Dominique de Villepin (La France humaniste) a officialisé sa candidature le 20 novembre 2026 (LCP, France 24) : il a été ajouté. François Ruffin (Debout !) a retiré sa candidature le 21 novembre 2026, sans soutenir aucun autre candidat de gauche encore en lice (franceinfo, LCP, France 24) : il a été retiré du comparateur avec ses mesures et sa position dans la boussole. Karim Bouamrane (Parti socialiste, maire de Saint-Ouen) a retiré sa candidature le 3 décembre 2026 et a annoncé son soutien à Raphaël Glucksmann (franceinfo, France 24, Le JDD) : il a été retiré du comparateur avec ses mesures et sa position dans la boussole. Aucune candidature n'est encore officiellement validée par le Conseil constitutionnel (parrainages attendus au plus tard le 12/03/2027). La primaire de la gauche socialiste et démocratique (PS/Place publique/GRS) a désigné Raphaël Glucksmann dès le premier tour le 11 octobre 2026 (66,17 % des voix) ; les autres candidats de cette primaire (Olivier Faure, Ségolène Royal, Emmanuel Maurel, Jérôme Guedj), qui ont annoncé soutenir le vainqueur, ont été retirés du comparateur. Marine Le Pen reste candidate du Rassemblement national ; son pourvoi en cassation est en cours, mais une décision n'est pas attendue avant le printemps/été 2027, soit après le premier tour (Jordan Bardella, réélu président du parti le 24 octobre 2026, n'est candidat qu'en cas de retrait de Marine Le Pen). 27 des 36 candidats disposent à ce stade d'au moins une mesure sourcée (melenchon, attal, philippe, retailleau, le-pen, tondelier, dupont-aignan, glucksmann, lalanne, lisnard, platret, riner, roussel, zemmour, branco, kazib et labib en ont plusieurs ; arthaud, asselineau, batho, becht, bertrand, collovati, egger, lassalle, markovic, mathieu en ont une seule) ; les 9 autres (Billetdoux, Durif, Legendre, Mikolajczak, Mlekuz, Philippot, Polony, Rohou, Villepin) n'ont encore aucune mesure sourcée, faute de texte lisible et recoupé dans les sources retenues. Le comparateur l'indique plutôt que d'extrapoler. Chaque mesure indique sa source et son niveau de confiance.",
+    "Tous les candidats officiellement déclarés selon les médias de référence (franceinfo, LCP, France 24, Le JDD) figurent dans le comparateur, par ordre alphabétique, y compris ceux dont aucune mesure sourcée n'a encore été recensée : leur carte l'indique explicitement (« aucune mesure recensée ») plutôt que d'extrapoler. La liste évolue à chaque nouvelle déclaration ou retrait de candidature : le trombinoscope de franceinfo (mis à jour au 22/10/2026) a permis d'identifier cinq candidatures qui manquaient encore au comparateur — Gilles Platret (maire de Chalon-sur-Saône, déclaré le 8 octobre 2026), Mira Markovic (Parti animaliste), Erwan Rohou (Mouvement écologiste indépendant), Christian Collovati et Augustin Billetdoux — désormais ajoutées ; depuis, le judoka Teddy Riner a annoncé sa candidature le 9 novembre 2026 (franceinfo, LCP, France 24), sans étiquette de parti : il a été ajouté. Dominique de Villepin (La France humaniste) a officialisé sa candidature le 20 novembre 2026 (LCP, France 24) : il a été ajouté. François Ruffin (Debout !) a retiré sa candidature le 21 novembre 2026, sans soutenir aucun autre candidat de gauche encore en lice (franceinfo, LCP, France 24) : il a été retiré du comparateur avec ses mesures et sa position dans la boussole. Karim Bouamrane (Parti socialiste, maire de Saint-Ouen) a retiré sa candidature le 3 décembre 2026 et a annoncé son soutien à Raphaël Glucksmann (franceinfo, France 24, Le JDD) : il a été retiré du comparateur avec ses mesures et sa position dans la boussole. Marine Tondelier (Les Écologistes) a retiré sa candidature le 13 décembre 2026, après l'approbation par 67 % des adhérents de son parti d'un accord de coalition avec La France insoumise en vue de soutenir Jean-Luc Mélenchon (franceinfo, LCP, France 24, Le JDD) : elle a été retirée du comparateur avec ses mesures et ses positions dans la boussole. Aucune candidature n'est encore officiellement validée par le Conseil constitutionnel (parrainages attendus au plus tard le 12/03/2027). La primaire de la gauche socialiste et démocratique (PS/Place publique/GRS) a désigné Raphaël Glucksmann dès le premier tour le 11 octobre 2026 (66,17 % des voix) ; les autres candidats de cette primaire (Olivier Faure, Ségolène Royal, Emmanuel Maurel, Jérôme Guedj), qui ont annoncé soutenir le vainqueur, ont été retirés du comparateur. Marine Le Pen reste candidate du Rassemblement national ; son pourvoi en cassation est en cours, mais une décision n'est pas attendue avant le printemps/été 2027, soit après le premier tour (Jordan Bardella, réélu président du parti le 24 octobre 2026, n'est candidat qu'en cas de retrait de Marine Le Pen). 26 des 35 candidats disposent à ce stade d'au moins une mesure sourcée (melenchon, attal, philippe, retailleau, le-pen, dupont-aignan, glucksmann, lalanne, lisnard, platret, riner, roussel, zemmour, branco, kazib et labib en ont plusieurs ; arthaud, asselineau, batho, becht, bertrand, collovati, egger, lassalle, markovic, mathieu en ont une seule) ; les 9 autres (Billetdoux, Durif, Legendre, Mikolajczak, Mlekuz, Philippot, Polony, Rohou, Villepin) n'ont encore aucune mesure sourcée, faute de texte lisible et recoupé dans les sources retenues. Le comparateur l'indique plutôt que d'extrapoler. Chaque mesure indique sa source et son niveau de confiance.",
 
 };
 
@@ -1164,113 +1164,6 @@ export const CANDIDATS: Candidat[] = [
           moyennes: { score: 0, avantages: [], risques: [], angleMort: "Mesure centrée sur le parc social et l'APL, dont cette catégorie est statistiquement moins bénéficiaire ; effet indirect non chiffré publiquement." },
           aisees: { score: 0, avantages: [], risques: [], angleMort: "Mesure sans effet direct documenté pour cette catégorie, non concernée par le logement social ou l'APL." },
           retraites: { score: 0, avantages: [], risques: ["Les retraités étrangers en situation régulière résidant en HLM ou bénéficiant de l'APL, souvent parmi les pensions les plus modestes, perdraient ce bénéfice selon cette proposition"], angleMort: "Aucune donnée publique ne chiffre le nombre de retraités concernés par cette restriction." },
-        },
-      },
-    ],
-  },
-  {
-    id: "tondelier",
-    nom: "Marine Tondelier",
-    parti: "Les Écologistes",
-    mesures: [
-      {
-        id: "mt-smic",
-        theme: "Pouvoir d'achat et économie",
-        titre: "Porter le Smic à 2 000 euros bruts",
-        resumeOfficiel:
-          "Lors du premier débat de la présidentielle organisé par le Medef (27 août 2026), Marine Tondelier a défendu de porter le Smic à 2 000 euros bruts, ainsi qu'un plan d'aide aux PME et petites entreprises, en affirmant que « le revenu des Français, c'est leur pouvoir d'achat » plutôt qu'un simple coût pour les entreprises.",
-        sourceOfficielle: "https://www.france24.com/fr/france/20260827-premier-d%C3%A9bat-de-la-pr%C3%A9sidentielle-2027-les-principales-propositions-des-candidats",
-        niveauConfiance: "confirme",
-        noteConfiance: "Proposition chiffrée, formulée publiquement lors du débat Medef du 27 août 2026 et rapportée par France 24 et franceinfo.",
-        impactParClasse: {
-          populaires: { score: 2, avantages: ["Hausse directe du salaire minimum, bénéficiant en priorité aux salariés les moins rémunérés, très représentés dans cette catégorie"], risques: ["Un Smic à 2 000 € bruts représente une hausse importante par rapport au Smic actuel (1 823 € bruts début 2026) ; un plan d'aide aux PME est annoncé en contrepartie mais son financement précis n'est pas chiffré publiquement"], angleMort: "Aucun chiffrage indépendant public de l'effet net sur l'emploi peu qualifié dans les petites entreprises." },
-          moyennes: { score: 0, avantages: ["Effet d'entraînement possible sur les grilles salariales proches du Smic"], risques: [], angleMort: "Effet sur les salariés situés juste au-dessus du nouveau Smic (tassement des grilles) non chiffré publiquement." },
-          aisees: { score: -1, avantages: [], risques: ["Pour les employeurs et actionnaires de PME, une hausse du coût du travail au niveau du Smic sans compensation intégrale pourrait peser sur les marges"], angleMort: "Le contenu exact du « plan d'aide » aux PME censé compenser le surcoût n'est pas détaillé publiquement." },
-          retraites: { score: 1, avantages: ["Effet indirect positif pour les retraités les plus modestes si la hausse du Smic sert de référence à une revalorisation d'autres minima sociaux"], risques: [], angleMort: "Aucun lien mécanique automatique entre Smic et minimum vieillesse n'est établi publiquement dans cette proposition." },
-        },
-      },
-      {
-        id: "mt-enseignants",
-        theme: "Services publics",
-        titre: "Augmenter les salaires des enseignants de 15 % sur le quinquennat",
-        resumeOfficiel:
-          "Marine Tondelier propose une hausse des salaires des enseignants de 15 % sur le quinquennat, une mesure comparée par la presse à celles d'autres candidats sur ce sujet (Gabriel Attal, Édouard Philippe).",
-        sourceOfficielle: "https://www.franceinfo.fr/elections/presidentielle/les-professeurs-courtises-par-les-candidats-a-la-presidentielle-2027-quelles-revalorisations-proposent-ils-avec-quels-financements_8161409.html",
-        niveauConfiance: "annonce",
-        noteConfiance: "Chiffre (15 % sur le quinquennat) rapporté par franceinfo dans un comparatif des propositions des candidats, mais sans détail public sur le financement propre à cette proposition, à la différence du chiffrage plus détaillé fourni par d'autres candidats sur le même sujet.",
-        impactParClasse: {
-          populaires: { score: 0, avantages: ["Une revalorisation générale peut, selon ses défenseurs, améliorer l'attractivité du métier dans les établissements les plus en difficulté"], risques: [], angleMort: "Absence de financement détaillé publiquement, à la différence d'autres candidats sur le même sujet." },
-          moyennes: { score: 0, avantages: ["Hausse bénéficiant à la profession enseignante, majoritairement issue de cette catégorie"], risques: [], angleMort: "Calendrier de mise en œuvre sur le quinquennat non précisé." },
-          aisees: { score: 0, avantages: [], risques: [], angleMort: "Mesure sans effet direct documenté pour cette catégorie." },
-          retraites: { score: 0, avantages: [], risques: [], angleMort: "Mesure sans effet direct documenté pour cette catégorie." },
-        },
-      },
-      {
-        id: "mt-sante-environnementale",
-        theme: "Écologie et énergie",
-        titre: "Sortir des pesticides de synthèse d'ici 2050 et interdire les aliments ultratransformés dans les cantines",
-        resumeOfficiel:
-          "Marine Tondelier propose un « pacte agricole » planifiant la sortie progressive des pesticides de synthèse et des engrais azotés d'ici 2050 avec un fonds de transition vers l'agroécologie, l'interdiction des aliments ultratransformés dans les cantines scolaires, la restriction de la publicité télévisée pour les produits trop sucrés ou salés avant 21h, et l'interdiction des perturbateurs endocriniens et substances cancérogènes, mutagènes ou toxiques pour la reproduction (dont les PFAS) dans les produits du quotidien.",
-        sourceOfficielle: "https://www.france24.com/fr/info-en-continu/20260530-pr%C3%A9sidentielle-tondelier-d%C3%A9voile-ses-mesures-pour-la-sant%C3%A9-environnementale",
-        niveauConfiance: "confirme",
-        noteConfiance: "Mesures détaillées publiquement le 30 mai 2026 et rapportées par France 24, avec échéances et dispositifs précis (2050, fonds de transition, restriction horaire de publicité).",
-        impactParClasse: {
-          populaires: { score: 1, avantages: ["L'interdiction des aliments ultratransformés dans les cantines scolaires bénéficie en priorité aux enfants scolarisés dans le public, où cette catégorie est proportionnellement plus représentée"], risques: ["La sortie des pesticides de synthèse, si elle renchérit les coûts de production agricole, pourrait se répercuter sur les prix alimentaires, qui pèsent proportionnellement plus sur le budget de cette catégorie"], angleMort: "Le fonds de transition agroécologique annoncé n'est pas chiffré publiquement, ce qui empêche d'évaluer s'il suffit à limiter une hausse des prix alimentaires." },
-          moyennes: { score: 0, avantages: ["Réduction de l'exposition aux perturbateurs endocriniens et aux PFAS dans les produits du quotidien"], risques: [], angleMort: "Effet sur le prix des produits de consommation courante (hygiène, textile) non chiffré publiquement." },
-          aisees: { score: 0, avantages: [], risques: ["Les agriculteurs et propriétaires fonciers de cette catégorie pourraient supporter une part du coût de la transition agroécologique en l'absence de compensation intégrale"], angleMort: "Répartition précise du financement du fonds de transition entre État, filières et exploitants non détaillée publiquement." },
-          retraites: { score: 0, avantages: ["Réduction de l'exposition aux substances cancérogènes et perturbateurs endocriniens, un enjeu de santé publique à long terme"], risques: [], angleMort: "Effet spécifique pour cette catégorie non chiffré publiquement, la mesure visant l'ensemble de la population." },
-        },
-      },
-      {
-        id: "mt-vie-republique",
-        theme: "Institutions et démocratie",
-        titre: "Instaurer une « Première République écologique et citoyenne »",
-        resumeOfficiel:
-          "Les Écologistes, portés par Marine Tondelier, proposent d'instaurer une « Première République écologique et citoyenne » mettant fin au « présidentialisme », consacrant l'indépendance de la justice dans la Constitution, et y inscrivant une règle de ne « pas prendre à la nature plus qu'elle ne peut se régénérer, ni produire plus qu'elle ne peut supporter en un an ».",
-        sourceOfficielle: "https://www.france24.com/fr/info-en-continu/20260713-2027-les-ecologistes-veulent-instaurer-la-premi%C3%A8re-r%C3%A9publique-%C3%A9cologique-et-citoyenne",
-        niveauConfiance: "annonce",
-        noteConfiance: "Projet institutionnel présenté publiquement le 13 juillet 2026 et rapporté par France 24 ; les modalités précises de la réforme constitutionnelle (procédure, calendrier) ne sont pas chiffrées ni détaillées à ce stade.",
-        impactParClasse: {
-          populaires: { score: 0, avantages: ["Objectif affiché de renforcement de l'État de droit et de la participation citoyenne, potentiellement plus protecteur pour les catégories les moins bien représentées dans les instances actuelles"], risques: [], angleMort: "Une réforme constitutionnelle n'a pas d'effet économique différencié direct par catégorie ; son impact dépendrait des lois adoptées ensuite, non connues à ce stade." },
-          moyennes: { score: 0, avantages: [], risques: [], angleMort: "Même angle mort que pour les autres catégories : effet dépendant de textes futurs non déterminés par cette seule mesure." },
-          aisees: { score: 0, avantages: [], risques: [], angleMort: "Aucun effet économique direct identifiable à ce stade." },
-          retraites: { score: 0, avantages: [], risques: [], angleMort: "Aucun effet économique direct identifiable à ce stade." },
-        },
-      },
-      {
-        id: "mt-retraites",
-        theme: "Retraites et modèle social",
-        titre: "Abroger la réforme de 2023 pour revenir à 62 ans, avec l'objectif de 60 ans pour les carrières longues et les métiers pénibles",
-        resumeOfficiel:
-          "Marine Tondelier veut abroger la dernière réforme des retraites — « On revient mécaniquement à 62 ans en un trait de plume » — et garde l'objectif d'un départ à 60 ans, en priorité pour les personnes ayant commencé à travailler tôt ou exercé un métier pénible. Le financement passerait notamment par un retour sur une partie des exonérations de cotisations accordées aux entreprises.",
-        sourceOfficielle:
-          "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/changement-de-systeme-passage-a-60-ou-a-65-ans-capitalisation-que-proposent-les-principaux-candidats-a-l-election-presidentielle-pour-les-retraites_8215784.html",
-        niveauConfiance: "confirme",
-        noteConfiance:
-          "Position rapportée par franceinfo (30 septembre 2026, avec citation directe) et par LCP (16 septembre 2026) dans leurs comparatifs des propositions sur les retraites.",
-        impactParClasse: {
-          populaires: { score: 1, avantages: ["Un retour à 62 ans, et à 60 ans pour les carrières longues et les métiers pénibles, bénéficie d'abord aux carrières commencées tôt, plus représentées dans cette catégorie"], risques: ["Financement non chiffré publiquement"], angleMort: "Le calendrier du passage à 60 ans et les critères de pénibilité ne sont pas précisés." },
-          moyennes: { score: 0, avantages: ["Départ possible plus tôt que dans le calendrier de la réforme de 2023"], risques: ["Financement non chiffré publiquement"], angleMort: "L'effet dépend de l'âge de début de carrière et du métier exercé ; aucun chiffrage par profil n'est disponible." },
-          aisees: { score: 0, avantages: [], risques: [], angleMort: "Le retour sur des exonérations de cotisations pèserait sur les entreprises ; l'effet pour cette catégorie n'est pas chiffré." },
-          retraites: { score: 1, avantages: ["Les personnes proches de la retraite partiraient plus tôt que dans le calendrier de la réforme de 2023"], risques: [], angleMort: "Aucun effet sur les pensions déjà liquidées ; l'équilibre financier du système n'est pas chiffré." },
-        },
-      },
-      {
-        id: "mt-heritages",
-        theme: "Pouvoir d'achat et économie",
-        titre: "Contribution de 10 % sur les héritages de plus de 4 millions d'euros",
-        resumeOfficiel:
-          "Les Écologistes proposent une contribution supplémentaire de 10 % sur les héritages de plus de 4 millions d'euros, avec un taux supplémentaire au-delà de 13 millions. Marine Tondelier résume : « La 'grande transmission' doit financer la 'grande transition' ».",
-        sourceOfficielle:
-          "https://lcp.fr/actualites/heritages-et-droits-de-succession-que-proposent-les-candidats-a-l-election",
-        niveauConfiance: "confirme",
-        noteConfiance:
-          "Proposition chiffrée rapportée par LCP et par franceinfo le 27 août 2026 dans leurs comparatifs sur la taxation des héritages.",
-        impactParClasse: {
-          populaires: { score: 0, avantages: [], risques: [], angleMort: "Catégorie non concernée par le seuil de 4 millions d'euros ; l'usage précis des recettes pour cette catégorie n'est pas chiffré." },
-          moyennes: { score: 0, avantages: [], risques: [], angleMort: "Catégorie non concernée par le seuil de 4 millions d'euros ; l'usage précis des recettes pour cette catégorie n'est pas chiffré." },
-          aisees: { score: -1, avantages: [], risques: ["Hausse de la fiscalité sur les héritages supérieurs à 4 millions d'euros, qui ne concerne que la partie la plus fortunée de cette catégorie"], angleMort: "Le nombre de successions concernées et le rendement attendu ne sont pas détaillés dans les sources consultées." },
-          retraites: { score: 0, avantages: [], risques: [], angleMort: "Catégorie non concernée, sauf patrimoine supérieur à 4 millions d'euros transmis." },
         },
       },
     ],

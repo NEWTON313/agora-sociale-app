@@ -32,7 +32,7 @@ export default function ParcoursTest() {
       className={`flex min-h-[44px] items-center gap-2.5 font-display text-[0.92rem] ${etape === n ? "font-medium text-ink" : "text-ink-faint hover:text-ink-soft"}`}
     >
       <span
-        className={`flex h-6 w-6 items-center justify-center rounded-full text-[0.8rem] ${etape === n ? "bg-accent-bleu text-white" : "bg-paper-deep"}`}
+        className={`flex h-6 w-6 items-center justify-center rounded-full text-[0.8rem] ${etape === n ? "bg-accent-bleu text-on-accent" : "bg-paper-deep"}`}
       >
         {n}
       </span>

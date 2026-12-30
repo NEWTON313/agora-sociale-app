@@ -18,7 +18,7 @@ export default function ScorePersonnalise({ resultat }: { resultat: ScorePersonn
 
   const width = scoreToWidth(scoreGlobal);
   const positif = scoreGlobal >= 0;
-  const couleur = scoreGlobal > 0 ? "#326049" : scoreGlobal < 0 ? "#8f382f" : "#5c6370";
+  const couleur = scoreGlobal > 0 ? "var(--c-positif)" : scoreGlobal < 0 ? "var(--c-negatif)" : "var(--c-ink-faint)";
 
   return (
     <div className="rounded-xl bg-paper-deep/60 px-4 py-3.5">

@@ -9,7 +9,7 @@ const TEXTE_PARTAGE = "Voici l'effet économique estimé des mesures des candida
 
 const boutonBase =
   "font-display text-[0.95rem] font-medium px-6 py-3 rounded-md border transition-all duration-300 inline-flex items-center";
-const boutonPrimaire = `${boutonBase} bg-accent-bleu text-white border-accent-bleu hover:bg-accent-bleu-soft hover:-translate-y-0.5`;
+const boutonPrimaire = `${boutonBase} bg-accent-bleu text-on-accent border-accent-bleu hover:bg-accent-bleu-soft hover:-translate-y-0.5`;
 const boutonSecondaire = `${boutonBase} bg-paper-raised text-ink border-line-strong hover:border-accent-bleu-soft hover:text-accent-bleu`;
 
 export default function PartagerResultat({ classe, poids }: { classe: ClasseId; poids: PoidsThemes }) {

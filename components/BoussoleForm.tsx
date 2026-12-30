@@ -273,7 +273,7 @@ export default function BoussoleForm({ classe, onModifierSituation }: { classe: 
                     role="radio"
                     aria-checked={r?.choix === o.cle}
                     onClick={() => choisir(q.id, r?.choix === o.cle ? null : o.cle)}
-                    className={`rounded-xl border px-4 py-3 text-left text-[1rem] leading-snug transition-colors ${
+                    className={`rounded-xl border px-4 py-3 text-left text-[1rem] leading-snug transition-all duration-200 active:scale-[0.99] ${
                       r?.choix === o.cle ? "border-accent-bleu bg-paper-deep font-medium text-ink" : r?.sansAvis ? "border-line text-ink-faint hover:border-line-strong" : "border-line text-ink-soft hover:border-line-strong"
                     }`}
                   >
@@ -301,7 +301,7 @@ export default function BoussoleForm({ classe, onModifierSituation }: { classe: 
                         type="button"
                         aria-pressed={r.poids === i.v}
                         onClick={() => pondérer(q.id, i.v)}
-                        className={`rounded-full px-3 py-1 ${r.poids === i.v ? "bg-accent-bleu text-white" : "bg-paper-deep text-ink-soft"}`}
+                        className={`rounded-full px-3 py-1 ${r.poids === i.v ? "bg-accent-bleu text-on-accent" : "bg-paper-deep text-ink-soft"}`}
                       >
                         {i.label}
                       </button>
@@ -322,7 +322,7 @@ export default function BoussoleForm({ classe, onModifierSituation }: { classe: 
           type="button"
           disabled={nbRepondues === 0}
           onClick={() => setResultat(true)}
-          className="rounded-xl bg-accent-bleu px-5 py-2.5 font-display text-[0.95rem] font-medium text-white disabled:opacity-40"
+          className="rounded-xl bg-accent-bleu px-5 py-2.5 font-display text-[0.95rem] font-medium text-on-accent disabled:opacity-40"
         >
           Voir ma proximité avec les candidats
         </button>

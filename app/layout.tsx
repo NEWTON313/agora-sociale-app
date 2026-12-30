@@ -101,7 +101,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="bg-paper text-ink font-body text-[17px] leading-[1.6]">
         <a
           href="#contenu"
-          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-md focus:bg-accent-bleu focus:px-4 focus:py-3 focus:font-display focus:text-white"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-md focus:bg-accent-bleu focus:px-4 focus:py-3 focus:font-display focus:text-on-accent"
         >
           Aller au contenu
         </a>
@@ -110,12 +110,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           className="h-1 w-full"
           style={{
             background:
-              "linear-gradient(to right, #3d5a78 0%, #3d5a78 25%, #566f4d 25%, #566f4d 50%, #7a4258 50%, #7a4258 75%, #9c7539 75%, #9c7539 100%)",
+              "linear-gradient(to right, var(--c-populaires) 0%, var(--c-populaires) 25%, var(--c-moyennes) 25%, var(--c-moyennes) 50%, var(--c-aisees) 50%, var(--c-aisees) 75%, var(--c-retraites) 75%, var(--c-retraites) 100%)",
           }}
         />
         <header className="sticky top-0 z-[100] border-b border-line bg-paper/85 backdrop-blur-xl">
           <div className="max-w-[1180px] mx-auto px-6 flex items-center justify-between flex-wrap gap-x-10 py-2 sm:py-3">
-            <Link href="/" className="font-body text-[1.55rem] font-semibold tracking-[-0.02em] no-underline">
+            <Link href="/" className="inline-flex min-h-[44px] items-center font-body text-[1.55rem] font-semibold tracking-[-0.02em] no-underline">
               <span className="text-accent-bleu">Mon</span> <span className="text-ink">Choix 2027</span>
             </Link>
             <nav
@@ -149,11 +149,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
             <div className="flex flex-col gap-2 font-display text-[0.92rem] text-ink-faint">
               <div>Projet citoyen · Présidentielle 2027</div>
-              <div className="flex flex-wrap gap-x-5 gap-y-2">
-                <Link href="/methodologie" className="underline underline-offset-4 hover:text-ink">Méthodologie</Link>
-                <Link href="/transparence" className="underline underline-offset-4 hover:text-ink">Transparence</Link>
-                <Link href="/mentions-legales" className="underline underline-offset-4 hover:text-ink">Mentions légales</Link>
-              </div>
+              <nav aria-label="Pied de page" className="flex flex-wrap gap-x-2 gap-y-1">
+                <Link href="/methodologie" className="inline-flex min-h-[44px] items-center px-1 underline underline-offset-4 hover:text-ink">Méthodologie</Link>
+                <Link href="/transparence" className="inline-flex min-h-[44px] items-center px-1 underline underline-offset-4 hover:text-ink">Transparence</Link>
+                <Link href="/mentions-legales" className="inline-flex min-h-[44px] items-center px-1 underline underline-offset-4 hover:text-ink">Mentions légales</Link>
+              </nav>
             </div>
           </div>
         </footer>

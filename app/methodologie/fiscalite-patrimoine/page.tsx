@@ -64,7 +64,7 @@ export default function FiscalitePatrimoinePage() {
         <h2 className="text-[1.7rem] mb-6">4. Argumentaire — sans trancher</h2>
         <div className="grid gap-5 max-sm:!grid-cols-1" style={{ gridTemplateColumns: "1fr 1fr" }}>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#326049" }}>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-positif)" }}>
               Arguments pour une fiscalité renforcée
             </div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
@@ -75,7 +75,7 @@ export default function FiscalitePatrimoinePage() {
             </ul>
           </div>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#8f382f" }}>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-negatif)" }}>
               Arguments pour un allègement
             </div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">

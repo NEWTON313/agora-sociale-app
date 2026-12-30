@@ -1,9 +1,82 @@
 @import "tailwindcss";
 @config "../tailwind.config.js";
 
+/* Palette : chaque couleur est une variable (valeurs RGB), lue par tailwind.config.js.
+   Le mode sombre suit le réglage du système (prefers-color-scheme). */
 :root {
   /* --font-display, --font-body et --font-mono sont définies par next/font (app/layout.tsx). */
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Mode clair : papier chaud, encre profonde, bleu marine. */
+  --c-ink: 12 16 24;
+  --c-ink-soft: 69 78 94;
+  --c-ink-faint: 92 99 112;
+  --c-paper: 247 245 240;
+  --c-paper-deep: 238 235 227;
+  --c-paper-raised: 255 255 255;
+  --c-line: 227 223 212;
+  --c-line-strong: 188 182 168;
+  --c-on-accent: 255 255 255;
+  --c-accent-bleu: 27 53 86;
+  --c-accent-bleu-soft: 57 86 112;
+  --c-accent-rouge: 138 47 53;
+  --c-accent-or: 156 117 57;
+  --c-grad-1: 39 73 122;
+  --c-grad-2: 27 53 86;
+  --c-grad-hover-1: 46 84 133;
+  --c-grad-hover-2: 37 70 110;
+  --c-populaires: 61 90 120;
+  --c-populaires-bg: 226 232 238;
+  --c-moyennes: 86 111 77;
+  --c-moyennes-bg: 230 235 227;
+  --c-aisees: 122 66 88;
+  --c-aisees-bg: 238 226 230;
+  --c-retraites: 156 117 57;
+  --c-retraites-bg: 241 232 215;
+  --c-positif: 50 96 73;
+  --c-negatif: 143 56 47;
+  --c-neutre: 167 174 185;
+  --c-selection: 231 220 196;
+  --c-shadow: 40 34 20;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Mode sombre : fond anthracite chaud, texte clair, bleu et couleurs de catégorie éclaircis
+       pour rester lisibles (contrastes vérifiés sur le fond sombre). */
+    --c-ink: 236 239 244;
+    --c-ink-soft: 190 198 212;
+    --c-ink-faint: 150 158 172;
+    --c-paper: 15 17 22;
+    --c-paper-deep: 23 26 33;
+    --c-paper-raised: 25 28 36;
+    --c-line: 42 46 56;
+    --c-line-strong: 72 78 92;
+    --c-on-accent: 12 16 24;
+    --c-accent-bleu: 140 174 214;
+    --c-accent-bleu-soft: 176 200 230;
+    --c-accent-rouge: 230 130 136;
+    --c-accent-or: 220 180 112;
+    --c-grad-1: 168 196 230;
+    --c-grad-2: 140 174 214;
+    --c-grad-hover-1: 184 208 236;
+    --c-grad-hover-2: 160 190 226;
+    --c-populaires: 128 168 210;
+    --c-populaires-bg: 30 42 58;
+    --c-moyennes: 150 190 128;
+    --c-moyennes-bg: 30 40 30;
+    --c-aisees: 214 146 172;
+    --c-aisees-bg: 48 32 40;
+    --c-retraites: 220 180 112;
+    --c-retraites-bg: 48 40 26;
+    --c-positif: 124 200 152;
+    --c-negatif: 236 130 120;
+    --c-neutre: 110 118 132;
+    --c-selection: 60 74 98;
+    --c-shadow: 0 0 0;
+    color-scheme: dark;
+  }
 }
 
 body {
@@ -43,7 +116,7 @@ body::before {
 .mono-nums { font-feature-settings: "tnum" 1, "zero" 1; }
 
 :focus-visible {
-  outline: 2px solid #1e3a5f;
+  outline: 2px solid rgb(var(--c-accent-bleu));
   outline-offset: 2px;
   border-radius: 2px;
 }
@@ -56,4 +129,34 @@ body::before {
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
+/* Finitions premium : titres aux lignes équilibrées, sélection assortie au papier,
+   bouton principal en dégradé avec reflet intérieur. */
+h1,
+h2 {
+  text-wrap: balance;
+}
+::selection {
+  background: rgb(var(--c-selection));
+  color: rgb(var(--c-ink));
+}
+.bouton-principal {
+  background-image: linear-gradient(180deg, rgb(var(--c-grad-1)) 0%, rgb(var(--c-grad-2)) 100%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.14),
+    0 14px 32px -12px rgba(var(--c-shadow), 0.55);
+}
+.bouton-principal:hover {
+  background-image: linear-gradient(180deg, rgb(var(--c-grad-hover-1)) 0%, rgb(var(--c-grad-hover-2)) 100%);
+}
+
+/* Barres de l'aperçu d'accueil : elles se déploient à l'affichage (désactivé si réduction de mouvement). */
+@keyframes grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+.animate-grow {
+  animation: grow 0.9s var(--ease) 0.35s both;
+  transform-origin: center;
 }

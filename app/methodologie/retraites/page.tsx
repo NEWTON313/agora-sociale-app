@@ -133,7 +133,7 @@ export default function RetraitesPage() {
         <h2 className="text-[1.7rem] mb-6">3. Argumentaire — report de l&apos;âge légal</h2>
         <div className="grid gap-5 max-sm:!grid-cols-1" style={{ gridTemplateColumns: "1fr 1fr" }}>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#326049" }}>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-positif)" }}>
               Arguments pour le report
             </div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
@@ -144,7 +144,7 @@ export default function RetraitesPage() {
             </ul>
           </div>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#8f382f" }}>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-negatif)" }}>
               Arguments contre le report
             </div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
@@ -160,7 +160,7 @@ export default function RetraitesPage() {
         <h2 className="text-[1.7rem] mb-6">4. Argumentaire — la suspension (LFSS 2026)</h2>
         <div className="grid gap-5 max-sm:!grid-cols-1" style={{ gridTemplateColumns: "1fr 1fr" }}>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#326049" }}>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-positif)" }}>
               Arguments pour la suspension
             </div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">
@@ -170,7 +170,7 @@ export default function RetraitesPage() {
             </ul>
           </div>
           <div className="bg-paper-raised p-7 rounded-2xl border border-line">
-            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "#8f382f" }}>
+            <div className="font-display text-[0.84rem] font-medium mb-2" style={{ color: "var(--c-negatif)" }}>
               Arguments contre la suspension
             </div>
             <ul className="list-disc pl-4.5 text-[0.9rem]">

@@ -52,7 +52,7 @@ export default async function ResultatPage({ searchParams }: { searchParams: Sea
         <div
           aria-hidden="true"
           className="pointer-events-none absolute -top-48 -right-40 h-[480px] w-[480px] rounded-full opacity-[0.14] blur-3xl"
-          style={{ background: "radial-gradient(circle, #395670 0%, transparent 68%)" }}
+          style={{ background: "radial-gradient(circle, var(--c-accent-bleu-soft) 0%, transparent 68%)" }}
         />
         <div className="relative max-w-[1180px] mx-auto px-6 py-20 max-[900px]:py-14">
           <div className="flex items-center gap-2.5 font-display text-[0.95rem] text-ink-faint mb-6">
@@ -92,15 +92,15 @@ export default async function ResultatPage({ searchParams }: { searchParams: Sea
           <ClassementPersonnalise classement={classement} resultats={resultats} attenuerSuivants={false} numeroter={false} />
         </div>
 
-        <div className="mt-10 p-9 rounded-2xl bg-accent-bleu text-white max-sm:p-6">
+        <div className="mt-10 p-9 rounded-2xl bg-accent-bleu text-on-accent max-sm:p-6">
           <h2 className="text-[1.7rem] mb-3">Et pour vous&nbsp;?</h2>
-          <p className="text-[1.02rem] text-white/80 mb-6 max-w-[52ch]">
+          <p className="text-[1.02rem] text-on-accent/80 mb-6 max-w-[52ch]">
             Le résultat dépend de la situation et des choix de chacun. Refaites le test avec les vôtres : le
             calcul se fait dans votre navigateur et rien n&apos;est conservé.
           </p>
           <Link
             href="/simulateur"
-            className="inline-flex items-center gap-3 bg-white text-accent-bleu font-display text-[1.02rem] font-medium px-7 py-3.5 rounded-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_32px_-10px_rgba(0,0,0,0.5)]"
+            className="inline-flex items-center gap-3 bg-paper-raised text-accent-bleu font-display text-[1.02rem] font-medium px-7 py-3.5 rounded-md transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_14px_32px_-10px_rgba(0,0,0,0.5)]"
           >
             Faire le test →
           </Link>
